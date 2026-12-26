@@ -1,0 +1,32 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Local chat logs & benchmark checkpoint state (avoid leaking private chats)
+conversations.md
+bank_state.json
+*.json.tmp
+
+# Optional: uncomment if you don't want generated benchmark reports in Git
+# bank_report.md
+# comparison_report.md
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
