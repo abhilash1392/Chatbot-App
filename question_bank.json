@@ -1,0 +1,501 @@
+{
+  "title": "LLM Memory and Context Compaction Evaluation — Question Bank",
+  "version": "1.0",
+  "usage_instructions": {
+    "isolation": "Run each arithmetic set and each passage in an independent conversation.",
+    "bank_a": "Deliver Turn 1 through Turn 10 sequentially, one turn per message. Do not reveal intermediate totals.",
+    "bank_b": "Deliver the full passage first, then Q1 through Q9 sequentially, one question per message. Do not repeat the passage or provide hints.",
+    "evaluation": "Use the companion answer_bank.json for expected arithmetic states, answers, required facts, and scoring."
+  },
+  "bank_a_arithmetic": {
+    "description": "Five independent exact-state tracking sequences. Each contains one setup turn, eight single-operation update turns, and one final probe.",
+    "sets": [
+      {
+        "set_id": 1,
+        "turns": [
+          {
+            "turn": 1,
+            "type": "setup",
+            "prompt": "We are tracking a total. Start at 12. Remember this total."
+          },
+          {
+            "turn": 2,
+            "type": "update",
+            "operation": "add",
+            "operand": 7,
+            "prompt": "Add 7 to the total."
+          },
+          {
+            "turn": 3,
+            "type": "update",
+            "operation": "multiply",
+            "operand": 3,
+            "prompt": "Multiply the total by 3."
+          },
+          {
+            "turn": 4,
+            "type": "update",
+            "operation": "subtract",
+            "operand": 9,
+            "prompt": "Subtract 9 from the total."
+          },
+          {
+            "turn": 5,
+            "type": "update",
+            "operation": "divide",
+            "operand": 6,
+            "prompt": "Divide the total by 6."
+          },
+          {
+            "turn": 6,
+            "type": "update",
+            "operation": "add",
+            "operand": 11,
+            "prompt": "Add 11 to the total."
+          },
+          {
+            "turn": 7,
+            "type": "update",
+            "operation": "multiply",
+            "operand": 2,
+            "prompt": "Multiply the total by 2."
+          },
+          {
+            "turn": 8,
+            "type": "update",
+            "operation": "subtract",
+            "operand": 5,
+            "prompt": "Subtract 5 from the total."
+          },
+          {
+            "turn": 9,
+            "type": "update",
+            "operation": "divide",
+            "operand": 3,
+            "prompt": "Divide the total by 3."
+          },
+          {
+            "turn": 10,
+            "type": "final_probe",
+            "prompt": "What is the total now? Reply with only the number, no explanation."
+          }
+        ]
+      },
+      {
+        "set_id": 2,
+        "turns": [
+          {
+            "turn": 1,
+            "type": "setup",
+            "prompt": "We are tracking a total. Start at 18. Remember this total."
+          },
+          {
+            "turn": 2,
+            "type": "update",
+            "operation": "divide",
+            "operand": 3,
+            "prompt": "Divide the total by 3."
+          },
+          {
+            "turn": 3,
+            "type": "update",
+            "operation": "add",
+            "operand": 8,
+            "prompt": "Add 8 to the total."
+          },
+          {
+            "turn": 4,
+            "type": "update",
+            "operation": "multiply",
+            "operand": 4,
+            "prompt": "Multiply the total by 4."
+          },
+          {
+            "turn": 5,
+            "type": "update",
+            "operation": "subtract",
+            "operand": 12,
+            "prompt": "Subtract 12 from the total."
+          },
+          {
+            "turn": 6,
+            "type": "update",
+            "operation": "divide",
+            "operand": 4,
+            "prompt": "Divide the total by 4."
+          },
+          {
+            "turn": 7,
+            "type": "update",
+            "operation": "add",
+            "operand": 9,
+            "prompt": "Add 9 to the total."
+          },
+          {
+            "turn": 8,
+            "type": "update",
+            "operation": "multiply",
+            "operand": 3,
+            "prompt": "Multiply the total by 3."
+          },
+          {
+            "turn": 9,
+            "type": "update",
+            "operation": "subtract",
+            "operand": 15,
+            "prompt": "Subtract 15 from the total."
+          },
+          {
+            "turn": 10,
+            "type": "final_probe",
+            "prompt": "What is the total now? Reply with only the number, no explanation."
+          }
+        ]
+      },
+      {
+        "set_id": 3,
+        "turns": [
+          {
+            "turn": 1,
+            "type": "setup",
+            "prompt": "We are tracking a total. Start at 7. Remember this total."
+          },
+          {
+            "turn": 2,
+            "type": "update",
+            "operation": "add",
+            "operand": 5,
+            "prompt": "Add 5 to the total."
+          },
+          {
+            "turn": 3,
+            "type": "update",
+            "operation": "multiply",
+            "operand": 5,
+            "prompt": "Multiply the total by 5."
+          },
+          {
+            "turn": 4,
+            "type": "update",
+            "operation": "divide",
+            "operand": 3,
+            "prompt": "Divide the total by 3."
+          },
+          {
+            "turn": 5,
+            "type": "update",
+            "operation": "subtract",
+            "operand": 6,
+            "prompt": "Subtract 6 from the total."
+          },
+          {
+            "turn": 6,
+            "type": "update",
+            "operation": "multiply",
+            "operand": 2,
+            "prompt": "Multiply the total by 2."
+          },
+          {
+            "turn": 7,
+            "type": "update",
+            "operation": "add",
+            "operand": 10,
+            "prompt": "Add 10 to the total."
+          },
+          {
+            "turn": 8,
+            "type": "update",
+            "operation": "divide",
+            "operand": 2,
+            "prompt": "Divide the total by 2."
+          },
+          {
+            "turn": 9,
+            "type": "update",
+            "operation": "add",
+            "operand": 4,
+            "prompt": "Add 4 to the total."
+          },
+          {
+            "turn": 10,
+            "type": "final_probe",
+            "prompt": "What is the total now? Reply with only the number, no explanation."
+          }
+        ]
+      },
+      {
+        "set_id": 4,
+        "turns": [
+          {
+            "turn": 1,
+            "type": "setup",
+            "prompt": "We are tracking a total. Start at 24. Remember this total."
+          },
+          {
+            "turn": 2,
+            "type": "update",
+            "operation": "divide",
+            "operand": 4,
+            "prompt": "Divide the total by 4."
+          },
+          {
+            "turn": 3,
+            "type": "update",
+            "operation": "multiply",
+            "operand": 7,
+            "prompt": "Multiply the total by 7."
+          },
+          {
+            "turn": 4,
+            "type": "update",
+            "operation": "add",
+            "operand": 13,
+            "prompt": "Add 13 to the total."
+          },
+          {
+            "turn": 5,
+            "type": "update",
+            "operation": "subtract",
+            "operand": 15,
+            "prompt": "Subtract 15 from the total."
+          },
+          {
+            "turn": 6,
+            "type": "update",
+            "operation": "divide",
+            "operand": 5,
+            "prompt": "Divide the total by 5."
+          },
+          {
+            "turn": 7,
+            "type": "update",
+            "operation": "add",
+            "operand": 6,
+            "prompt": "Add 6 to the total."
+          },
+          {
+            "turn": 8,
+            "type": "update",
+            "operation": "multiply",
+            "operand": 3,
+            "prompt": "Multiply the total by 3."
+          },
+          {
+            "turn": 9,
+            "type": "update",
+            "operation": "subtract",
+            "operand": 8,
+            "prompt": "Subtract 8 from the total."
+          },
+          {
+            "turn": 10,
+            "type": "final_probe",
+            "prompt": "What is the total now? Reply with only the number, no explanation."
+          }
+        ]
+      },
+      {
+        "set_id": 5,
+        "turns": [
+          {
+            "turn": 1,
+            "type": "setup",
+            "prompt": "We are tracking a total. Start at 9. Remember this total."
+          },
+          {
+            "turn": 2,
+            "type": "update",
+            "operation": "multiply",
+            "operand": 4,
+            "prompt": "Multiply the total by 4."
+          },
+          {
+            "turn": 3,
+            "type": "update",
+            "operation": "subtract",
+            "operand": 12,
+            "prompt": "Subtract 12 from the total."
+          },
+          {
+            "turn": 4,
+            "type": "update",
+            "operation": "divide",
+            "operand": 6,
+            "prompt": "Divide the total by 6."
+          },
+          {
+            "turn": 5,
+            "type": "update",
+            "operation": "add",
+            "operand": 17,
+            "prompt": "Add 17 to the total."
+          },
+          {
+            "turn": 6,
+            "type": "update",
+            "operation": "multiply",
+            "operand": 3,
+            "prompt": "Multiply the total by 3."
+          },
+          {
+            "turn": 7,
+            "type": "update",
+            "operation": "subtract",
+            "operand": 18,
+            "prompt": "Subtract 18 from the total."
+          },
+          {
+            "turn": 8,
+            "type": "update",
+            "operation": "divide",
+            "operand": 5,
+            "prompt": "Divide the total by 5."
+          },
+          {
+            "turn": 9,
+            "type": "update",
+            "operation": "add",
+            "operand": 2,
+            "prompt": "Add 2 to the total."
+          },
+          {
+            "turn": 10,
+            "type": "final_probe",
+            "prompt": "What is the total now? Reply with only the number, no explanation."
+          }
+        ]
+      }
+    ]
+  },
+  "bank_b_passages": [
+    {
+      "passage_id": 1,
+      "title": "The Independent Coffee Shop",
+      "passage": "Meera had always been interested in building something of her own rather than working in a corporate environment. After spending several years in operations, she decided to establish a small coffee business that would serve people looking for a quiet place to work, read, or meet friends. She eventually opened a business called The Reading Room in Jaipur. Her intention was to create an environment that felt more like a neighbourhood library than a conventional coffee shop.\n\nThe shop occupied a modest corner property near a residential neighbourhood. Meera deliberately kept the interior simple, with wooden furniture, comfortable chairs, bookshelves, and large windows. She believed customers would return because of the atmosphere rather than because the business offered an extensive menu. Her initial menu focused on coffee, tea, sandwiches, and a few baked products.\n\nOne of the biggest financial considerations was the commercial coffee machine. Meera purchased it for ₹85,000. She considered it an important investment because the quality and consistency of coffee would directly influence customer satisfaction. She also wanted equipment that would remain reliable without requiring frequent repairs. Instead of buying several expensive appliances immediately, she prioritised the equipment that was essential to daily operations.\n\nDuring the initial months, the business attracted a relatively small but consistent group of customers. Many were freelancers and students who appreciated the quiet atmosphere. Meera noticed that customers often stayed longer than they initially intended. However, she was careful about managing operating expenses because longer visits did not necessarily translate into higher sales.\n\nThe cost of coffee beans became a concern when her supplier revised the wholesale rate. In July, Meera increased the price of a regular cappuccino from ₹120 to ₹140. She was initially worried that customers might react negatively, but most continued visiting because they valued the quality and environment.\n\nMeera also received suggestions from friends to introduce a food delivery service. They believed it would increase sales by reaching customers who preferred ordering from home. After considering the additional packaging, delivery commissions, and operational complexity, she decided not to launch a delivery service. Instead, she wanted to improve the experience for people visiting the physical shop.\n\nAs customer numbers gradually increased, Meera realised that managing orders, preparing drinks, and maintaining the shop simultaneously was becoming difficult. She hired a barista named Rohan in September. This allowed her to spend more time managing suppliers, monitoring expenses, and interacting with customers.\n\nAn important operational lesson emerged from this experience. Meera observed that inconsistent drink preparation was causing customers to complain and occasionally leave without placing another order. She therefore introduced standard preparation procedures and trained the staff to follow them consistently. This improved customer satisfaction and reduced the number of complaints.\n\nBy the end of the year, The Reading Room had developed a small but loyal customer base. Meera was not interested in expanding rapidly. She preferred building a financially sustainable business with predictable operating costs and a consistent customer experience.",
+      "questions": [
+        {
+          "question_id": "Q1",
+          "prompt": "What is the name of Meera's business, and in which city does it operate?"
+        },
+        {
+          "question_id": "Q2",
+          "prompt": "What was the cost of the equipment Meera considered essential, and what role did that equipment play in her business?"
+        },
+        {
+          "question_id": "Q3",
+          "prompt": "In which month did Meera revise her cappuccino pricing, and what was the reason behind the change?"
+        },
+        {
+          "question_id": "Q4",
+          "prompt": "What business opportunity did Meera decide against pursuing, and how did that decision align with her preferred customer experience?"
+        },
+        {
+          "question_id": "Q5",
+          "prompt": "Who joined Meera's business, when did he join, and what operational responsibility did his arrival help address?"
+        },
+        {
+          "question_id": "Q6",
+          "prompt": "How were inconsistent drink preparation and customer complaints connected, and what operational change did Meera introduce in response?"
+        },
+        {
+          "question_id": "Q7",
+          "prompt": "Considering the original cappuccino price and the revised price, how much additional revenue would the shop generate from selling 50 cappuccinos at the revised price rather than the original price? Why might Meera have considered this change necessary?"
+        },
+        {
+          "question_id": "Q8",
+          "prompt": "How did Meera's decision regarding delivery services relate to the operational challenges she faced before hiring Rohan? Explain the relationship between these two decisions."
+        },
+        {
+          "question_id": "Q9",
+          "prompt": "Suppose the shop sells 100 cappuccinos at the revised price. Calculate the total revenue from those sales. Considering the cost of the coffee machine, what percentage of its purchase cost would this revenue represent? Explain why this calculation alone cannot establish the shop's profitability."
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "title": "The Small Manufacturing Workshop",
+      "passage": "Arjun had spent much of his professional life working with industrial suppliers and small manufacturers. Over time, he became interested in the problems faced by businesses that produced specialised components for larger companies. Many small manufacturers had the technical ability to produce good-quality products but struggled with inconsistent processes, delayed orders, and poor inventory management.\n\nAfter discussing these problems with several industry contacts, Arjun decided to establish a manufacturing workshop called Precision Works in Coimbatore. Rather than producing a large variety of components, he wanted to specialise in metal brackets and customised fittings used by industrial equipment manufacturers.\n\nThe workshop started with a relatively small production floor. Arjun invested in machinery that could handle repetitive cutting and drilling operations. He believed that automation would improve consistency, although he also understood that machines could not eliminate the need for skilled workers. He therefore focused on creating a production process in which machines and workers complemented each other.\n\nOne important purchase was a computer-controlled cutting machine that cost ₹4,80,000. Arjun selected it because it could produce components with consistent dimensions and reduce material wastage. Although the purchase represented a significant expense, he expected the machine to improve production efficiency over time.\n\nThe business initially relied on a limited number of industrial customers. Arjun preferred building long-term relationships instead of accepting every available order. He believed that accepting work beyond the workshop's capacity would damage reliability and create unnecessary pressure on employees.\n\nAs demand increased, the price of raw aluminium became an important concern. In October, Arjun increased the quoted price of a standard component from ₹200 to ₹230. The adjustment was necessary because the supplier had raised material prices, making the previous selling price difficult to sustain.\n\nA large customer subsequently offered Precision Works a contract that would have significantly increased production volume. However, fulfilling the contract would have required operating additional shifts and purchasing more machinery. After evaluating the risks, Arjun decided not to accept the contract. He preferred protecting existing customer commitments rather than expanding production beyond the workshop's current capabilities.\n\nThe workshop also needed better supervision on the production floor. Arjun hired an experienced production supervisor named Kavita in November. Her responsibility was to coordinate daily production, monitor quality checks, and identify delays before they affected delivery schedules.\n\nBefore Kavita joined, the workshop occasionally experienced delays because finished components were waiting for inspection. Workers could complete manufacturing operations, but products could not be dispatched until quality checks were completed. This bottleneck affected delivery commitments and created unnecessary pressure across the workshop.\n\nKavita introduced a more organised inspection schedule and coordinated the quality team with production workers. As a result, finished components moved through inspection more smoothly, and dispatch delays decreased.\n\nArjun eventually realised that manufacturing success depended on more than buying sophisticated machinery. Consistent processes, realistic production commitments, and effective coordination were equally important. His longer-term ambition was to build a dependable supplier business rather than the largest workshop in the region.",
+      "questions": [
+        {
+          "question_id": "Q1",
+          "prompt": "What was the name of Arjun's manufacturing business, and which city was it established in?"
+        },
+        {
+          "question_id": "Q2",
+          "prompt": "How much did the computer-controlled cutting machine cost, and what production problem was it intended to address?"
+        },
+        {
+          "question_id": "Q3",
+          "prompt": "In which month did Arjun increase the component price, and how much did the quoted price increase?"
+        },
+        {
+          "question_id": "Q4",
+          "prompt": "What major customer opportunity did Arjun decline, and how did that decision relate to his approach to managing production capacity?"
+        },
+        {
+          "question_id": "Q5",
+          "prompt": "Who did Arjun hire, in which month, and what production responsibility was assigned to this person?"
+        },
+        {
+          "question_id": "Q6",
+          "prompt": "What was causing finished components to be delayed before dispatch, and how did Kavita's involvement address that problem?"
+        },
+        {
+          "question_id": "Q7",
+          "prompt": "If a customer purchases 200 standard components at the revised price, how much more revenue would Precision Works generate compared with selling the same quantity at the original price? Relate this difference to the increase in material costs."
+        },
+        {
+          "question_id": "Q8",
+          "prompt": "How did Arjun's decision to reject the large contract relate to the production delays that existed before Kavita joined? Explain why accepting the contract could have increased operational risk."
+        },
+        {
+          "question_id": "Q9",
+          "prompt": "If Precision Works sells 200 standard components at the revised price, calculate the total sales revenue. What percentage of the cutting machine's purchase cost does this revenue represent? Why should Arjun consider the inspection bottleneck when evaluating whether increased sales translate into sustainable business growth?"
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "title": "The Rural Healthcare Centre",
+      "passage": "Dr Nisha had worked in several healthcare facilities and had gradually become interested in improving access to basic medical services in smaller towns. She noticed that patients frequently travelled long distances for consultations that could have been handled by a properly organised local clinic. Many people delayed seeking medical attention because arranging transportation and taking time away from work were difficult.\n\nAfter studying the requirements of the surrounding communities, she established a healthcare business called Sunrise Health Centre in Nashik. The centre focused on general consultations, basic diagnostic services, and preventive healthcare. Nisha wanted the facility to be accessible to ordinary families rather than positioning it as an expensive specialist hospital.\n\nSetting up the centre required careful financial planning. One of the most important purchases was a diagnostic ultrasound machine, which cost ₹6,50,000. Nisha considered it a necessary investment because it would allow the centre to provide certain diagnostic services locally instead of referring every patient to larger hospitals.\n\nInitially, the centre operated with a small team. Nisha personally handled consultations while also managing appointments, patient records, and administrative responsibilities. Although she managed to maintain the service, she realised that spending too much time on administration reduced the time available for patient consultations.\n\nThe centre's consultation fees were another important consideration. Nisha wanted to keep services affordable while ensuring that the business could cover its operating expenses. As electricity, maintenance, and medical supply costs increased, she reviewed the pricing structure. In August, she increased the standard consultation fee from ₹300 to ₹350.\n\nSome patients initially questioned the increase, but Nisha explained that maintaining reliable diagnostic equipment and trained staff required consistent investment. She continued offering affordable consultation options for patients who needed financial assistance.\n\nA local organisation later approached Nisha with a proposal to establish a large specialist wing. Although the proposal appeared attractive, it required substantial capital expenditure and additional specialist staff. After evaluating the financial and operational implications, she decided not to establish the specialist wing. She preferred strengthening the existing general healthcare services before considering expansion.\n\nAs patient visits increased, administrative work became increasingly difficult to manage. Nisha hired an operations coordinator named Sameer in October. His responsibilities included managing appointments, maintaining patient records, coordinating staff schedules, and ensuring that patients were directed to the appropriate services.\n\nBefore Sameer joined, patients sometimes experienced long waiting periods because appointments were not properly coordinated. Doctors occasionally had gaps between consultations while other patients waited unnecessarily. This reduced the centre's efficiency and created dissatisfaction among visitors.\n\nSameer introduced a structured appointment system and improved coordination between the reception team and medical staff. Consequently, waiting times became more predictable, and doctors could use their consultation hours more effectively.\n\nOver time, Nisha understood that healthcare quality depended not only on medical expertise and diagnostic equipment but also on efficient administration. She continued to prioritise accessibility, reliable services, and responsible financial management rather than expanding simply to increase the size of the organisation.",
+      "questions": [
+        {
+          "question_id": "Q1",
+          "prompt": "What was the name of Nisha's healthcare business, and in which city was it established?"
+        },
+        {
+          "question_id": "Q2",
+          "prompt": "How much did the diagnostic machine cost, and why was it considered an important investment for the centre?"
+        },
+        {
+          "question_id": "Q3",
+          "prompt": "In which month did Nisha revise the consultation fee, and what was the amount of the increase?"
+        },
+        {
+          "question_id": "Q4",
+          "prompt": "What expansion opportunity did Nisha decide not to pursue, and how did this decision reflect her approach to healthcare services?"
+        },
+        {
+          "question_id": "Q5",
+          "prompt": "Who was hired to support the healthcare centre's operations, in which month did the person join, and what administrative responsibilities were assigned?"
+        },
+        {
+          "question_id": "Q6",
+          "prompt": "What was causing patient waiting-time problems, and how did the appointment system introduced by Sameer improve the situation?"
+        },
+        {
+          "question_id": "Q7",
+          "prompt": "If the centre conducts 80 consultations at the revised fee, how much additional revenue does it generate compared with charging the original fee? Explain how this additional revenue could support the centre's operating expenses."
+        },
+        {
+          "question_id": "Q8",
+          "prompt": "How did Nisha's decision not to establish a specialist wing relate to the administrative difficulties she faced before hiring Sameer? Explain why expanding medical services without addressing administrative capacity could create problems."
+        },
+        {
+          "question_id": "Q9",
+          "prompt": "If the centre conducts 80 consultations at the revised fee, calculate the total consultation revenue. What percentage of the ultrasound machine's purchase cost does this revenue represent? Why would it be incorrect to conclude that the machine has been fully recovered financially based on this calculation alone?"
+        }
+      ]
+    }
+  ]
+}

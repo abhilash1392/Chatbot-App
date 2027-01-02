@@ -1,0 +1,49 @@
+{
+  "bank_a": {
+    "1": {
+      "final_answer": 46
+    }
+  },
+  "bank_b": {
+    "1": {
+      "questions": {
+        "Q1": {
+          "correct_answer": "Maya's bakery is called Hearth & Crumb, and it is located in Pune.",
+          "required_facts": [
+            "business name: Hearth & Crumb",
+            "city: Pune"
+          ]
+        },
+        "Q2": {
+          "correct_answer": "The deck oven cost ₹60,000. It was important because consistent heat was essential for sourdough quality.",
+          "required_facts": [
+            "oven cost: ₹60,000",
+            "purpose: consistent heat for sourdough quality"
+          ]
+        },
+        "Q3": {
+          "correct_answer": "Maya raised the sourdough loaf price in March, from ₹200 to ₹240 (an increase of ₹40), because flour prices increased.",
+          "required_facts": [
+            "month and price change: March, ₹200 to ₹240",
+            "reason: flour prices increased"
+          ]
+        },
+        "Q4": {
+          "correct_answer": "No, Maya decided not to join food delivery apps. She preferred to serve neighborhood customers directly in the shop.",
+          "required_facts": [
+            "decision: did not join food delivery apps",
+            "reason: preferred serving neighborhood customers directly in the shop"
+          ]
+        }
+      }
+    }
+  },
+  "scoring_rubric_0_to_10": {
+    "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+    "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+    "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+    "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+    "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+    "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+  }
+}

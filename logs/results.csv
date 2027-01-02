@@ -1,0 +1,726 @@
+run_id,timestamp,arm,bank,set_id,turn_no,turn_label,model,summarizer_model,num_ctx,trigger_tokens,action,kv_cache_invalidated,prompt_eval_count,eval_count,prompt_eval_duration_ns,eval_duration_ns,total_duration_ns,wall_time_s,ttft_s,eval_rate_tps,summary_overhead_s,response_text,summary_text
+20270101_151324,2027-01-01T15:19:28,full,a,1,1,Turn 1,qwen3.5:0.8b,,4048,3400,none,False,66,4030,1115543000,353477625000,361653649500,363.745852,1.115543,11.401,0.0,,
+20270101_151324,2027-01-01T15:24:48,full,a,1,2,Turn 2,qwen3.5:0.8b,,4048,3400,none,False,84,4010,517942000,317888889000,318472949000,320.512919,0.517942,12.6145,0.0,,
+20270101_151324,2027-01-01T15:27:11,full,a,1,3,Turn 3,qwen3.5:0.8b,,4048,3400,none,False,101,1558,509372000,139459495000,140024946400,142.092746,0.509372,11.1717,0.0,"To determine the next value, we track the steps from the previous step (start with 10):
+
+1. Add 15 to the total: $10 + 15 = 25$
+2. Multiply by 2: $25 \times 2 = 50$
+
+The total is now **50**.",
+20270101_151324,2027-01-01T15:33:25,full,a,1,4,Turn 4,qwen3.5:0.8b,,4048,3400,none,False,192,3904,2100121000,370657006000,372834966700,374.866134,2.100121,10.5326,0.0,,
+20270101_151324,2027-01-01T15:39:44,full,a,1,5,Turn 5,qwen3.5:0.8b,,4048,3400,none,False,217,3837,630639000,375576137000,376400694500,378.451538,0.630639,10.2163,0.0,46,
+20270101_151324,2027-01-01T15:46:03,full,b,1,1,passage,qwen3.5:0.8b,,4048,3400,none,False,186,3909,3192391000,373638696000,376910468600,378.957021,3.192391,10.462,0.0,,
+20270101_151324,2027-01-01T15:50:33,full,b,1,2,Q1,qwen3.5:0.8b,,4048,3400,none,False,212,3307,577005000,267149811999,267791065000,269.841598,0.577005,12.3788,0.0,I have read the passage. The bakery is named **Hearth & Crumb** and it is located in **Pune**.,
+20270101_151324,2027-01-01T15:55:40,full,b,1,3,Q2,qwen3.5:0.8b,,4048,3400,none,False,262,3832,926774000,304363093000,305339956200,307.429331,0.926774,12.5902,0.0,,
+20270101_151324,2027-01-01T16:00:53,full,b,1,4,Q3,qwen3.5:0.8b,,4048,3400,none,False,290,3806,569816000,310676630000,311301559600,313.364868,0.569816,12.2507,0.0,,
+20270101_151324,2027-01-01T16:06:16,full,b,1,5,Q4,qwen3.5:0.8b,,4048,3400,none,False,313,3783,598031000,320308530000,320974742300,323.031293,0.598031,11.8105,0.0,,
+20270101_161820,2027-01-01T16:23:47,full,a,1,1,Turn 1,qwen3.5:0.8b,,4048,3400,none,False,66,3605,1631056000,322985429000,324861101700,326.937643,1.631056,11.1615,0.0,We are tracking a total at 12.,
+20270101_161820,2027-01-01T16:29:03,full,a,1,2,Turn 2,qwen3.5:0.8b,,4048,3400,none,False,93,4003,554843000,313410859000,314040985800,316.082864,0.554843,12.7724,0.0,,
+20270101_161820,2027-01-01T16:33:36,full,a,1,3,Turn 3,qwen3.5:0.8b,,4048,3400,none,False,110,3986,455350000,270461916000,270979217000,273.033179,0.45535,14.7377,0.0,,
+20270101_161820,2027-01-01T16:38:57,full,a,1,4,Turn 4,qwen3.5:0.8b,,4048,3400,none,False,128,3968,427531000,318072911000,318555319400,320.608339,0.427531,12.4751,0.0,,
+20270101_161820,2027-01-01T16:43:46,full,a,1,5,Turn 5,qwen3.5:0.8b,,4048,3400,none,False,146,3949,415867000,286264785000,286743982200,288.791857,0.415867,13.7949,0.0,,
+20270101_161820,2027-01-01T16:48:42,full,a,1,6,Turn 6,qwen3.5:0.8b,,4048,3400,none,False,164,3932,402341000,293253570000,293704224000,295.745754,0.402341,13.4082,0.0,,
+20270101_161820,2027-01-01T16:53:17,full,a,1,7,Turn 7,qwen3.5:0.8b,,4048,3400,none,False,181,3914,399189000,273365729000,273809884800,275.842665,0.399189,14.3178,0.0,,
+20270101_161820,2027-01-01T16:58:15,full,a,1,8,Turn 8,qwen3.5:0.8b,,4048,3400,none,False,199,3896,444841000,294860280000,295355141100,297.38701,0.444841,13.213,0.0,,
+20270101_161820,2027-01-01T17:02:57,full,a,1,9,Turn 9,qwen3.5:0.8b,,4048,3400,none,False,217,3879,396275000,279843712000,280285794300,282.338265,0.396275,13.8613,0.0,,
+20270101_161820,2027-01-01T17:07:25,full,a,1,10,Turn 10,qwen3.5:0.8b,,4048,3400,none,False,242,3853,536602000,265731859000,266324811700,268.365044,0.536602,14.4996,0.0,,
+20270101_161820,2027-01-01T17:12:38,full,a,2,1,Turn 1,qwen3.5:0.8b,,4048,3400,none,False,66,4030,1023002000,309400358000,310471648300,312.513923,1.023002,13.0252,0.0,,
+20270101_161820,2027-01-01T17:17:40,full,a,2,2,Turn 2,qwen3.5:0.8b,,4048,3400,none,False,84,4011,435976000,299317894000,299797905900,301.845587,0.435976,13.4005,0.0,,
+20270101_161820,2027-01-01T17:20:57,full,a,2,3,Turn 3,qwen3.5:0.8b,,4048,3400,none,False,101,2797,432197000,194166337000,194644739000,196.683734,0.432197,14.4052,0.0,"Based on the starting value of 18:
+1.  **Divide by 3**: $18 / 3 = 6$.
+2.  **Add 8 to total**: $6 + 8 = 14$.",
+20270101_161820,2027-01-01T17:24:37,full,a,2,4,Turn 4,qwen3.5:0.8b,,4048,3400,none,False,170,3272,1147020000,217088806000,218293040700,220.337804,1.14702,15.0722,0.0,"Based on the initial instruction, tracking a total starting at 18:
+
+1.  **Divide by 3**: $18 / 3 = 6$.
+2.  **Add 8 to the total**: $6 + 8 = 14$.
+3.  **Multiply by 4**: $14 \times 4 = 56$.
+
+Final result: 56.",
+20270101_161820,2027-01-01T17:29:12,full,a,2,5,Turn 5,qwen3.5:0.8b,,4048,3400,none,False,277,3818,1687969000,270864822000,272610051900,274.652836,1.687969,14.0956,0.0,,
+20270101_161820,2027-01-01T17:33:44,full,a,2,6,Turn 6,qwen3.5:0.8b,,4048,3400,none,False,295,3801,419555000,269921924000,270389475900,272.46725,0.419555,14.0818,0.0,,
+20270101_161820,2027-01-01T17:39:01,full,a,2,7,Turn 7,qwen3.5:0.8b,,4048,3400,none,False,312,3784,410709000,314569286000,315031504100,317.086207,0.410709,12.0291,0.0,,
+20270101_161820,2027-01-01T17:45:22,full,a,2,8,Turn 8,qwen3.5:0.8b,,4048,3400,none,False,329,3767,517712000,378195226000,378794792700,380.820203,0.517712,9.9605,0.0,,
+20270101_161820,2027-01-01T17:50:47,full,a,2,9,Turn 9,qwen3.5:0.8b,,4048,3400,none,False,348,3748,545540000,322850052000,323457887900,325.51299,0.54554,11.6091,0.0,,
+20270101_161820,2027-01-01T17:56:56,full,a,2,10,Turn 10,qwen3.5:0.8b,,4048,3400,none,False,373,3723,684256000,365751565000,366537395000,368.598914,0.684256,10.179,0.0,,
+20270101_161820,2027-01-01T18:04:52,full,a,3,1,Turn 1,qwen3.5:0.8b,,4048,3400,none,False,65,3908,1247875000,472382698000,473689525200,475.76366,1.247875,8.273,0.0,Tracking active. Start at 7.,
+20270101_161820,2027-01-01T18:12:22,full,a,3,2,Turn 2,qwen3.5:0.8b,,4048,3400,none,False,90,4006,741627000,447634466000,448470582700,450.520789,0.741627,8.9493,0.0,,
+20270101_161820,2027-01-01T18:18:41,full,a,3,3,Turn 3,qwen3.5:0.8b,,4048,3400,none,False,107,3989,398426000,375995748000,376448567000,378.522494,0.398426,10.6092,0.0,,
+20270101_161820,2027-01-01T18:24:52,full,a,3,4,Turn 4,qwen3.5:0.8b,,4048,3400,none,False,125,3971,416204000,368167405000,368636739100,370.691133,0.416204,10.7859,0.0,,
+20270101_161820,2027-01-01T18:31:49,full,a,3,5,Turn 5,qwen3.5:0.8b,,4048,3400,none,False,143,3953,428967000,415380256000,415858953500,417.902258,0.428967,9.5166,0.0,,
+20270101_161820,2027-01-01T18:37:29,full,a,3,6,Turn 6,qwen3.5:0.8b,,4048,3400,none,False,160,3935,515260000,336620131000,337212197400,339.264625,0.51526,11.6897,0.0,,
+20270101_161820,2027-01-01T18:42:18,full,a,3,7,Turn 7,qwen3.5:0.8b,,4048,3400,none,False,178,3916,426293000,286712431000,287198882700,289.255687,0.426293,13.6583,0.0,,
+20270101_161820,2027-01-01T18:47:15,full,a,3,8,Turn 8,qwen3.5:0.8b,,4048,3400,none,False,196,3898,410827000,294734526000,295196999500,297.243352,0.410827,13.2255,0.0,,
+20270101_161820,2027-01-01T18:51:57,full,a,3,9,Turn 9,qwen3.5:0.8b,,4048,3400,none,False,213,3883,416889000,279299705000,279769568500,281.806705,0.416889,13.9026,0.0,,
+20270101_161820,2027-01-01T18:56:24,full,a,3,10,Turn 10,qwen3.5:0.8b,,4048,3400,none,False,238,3856,534471000,264412153999,264997442700,267.062863,0.534471,14.5833,0.0,,
+20270101_161820,2027-01-01T19:00:07,full,a,4,1,Turn 1,qwen3.5:0.8b,,4048,3400,none,False,66,2800,1056493999,219537370000,220641433500,222.683709,1.056494,12.7541,0.0,I confirm tracking the total starting from 24. Memory has this fact preserved.,
+20270101_161820,2027-01-01T19:04:25,full,a,4,2,Turn 2,qwen3.5:0.8b,,4048,3400,none,False,101,3553,643780000,255949199000,256666656800,258.725569,0.64378,13.8817,0.0,6,
+20270101_161820,2027-01-01T19:09:31,full,a,4,3,Turn 3,qwen3.5:0.8b,,4048,3400,none,False,119,3977,411648000,302949676000,303417630900,305.473657,0.411648,13.1276,0.0,,
+20270101_161820,2027-01-01T19:14:34,full,a,4,4,Turn 4,qwen3.5:0.8b,,4048,3400,none,False,137,3958,440156000,300117145000,300612583100,302.655472,0.440156,13.1882,0.0,,
+20270101_161820,2027-01-01T19:19:40,full,a,4,5,Turn 5,qwen3.5:0.8b,,4048,3400,none,False,156,3940,450787000,304287651000,304787060900,306.82101,0.450787,12.9483,0.0,,
+20270101_161820,2027-01-01T19:24:37,full,a,4,6,Turn 6,qwen3.5:0.8b,,4048,3400,none,False,174,3922,428167000,294080710000,294582160800,296.623832,0.428167,13.3365,0.0,,
+20270101_161820,2027-01-01T19:29:43,full,a,4,7,Turn 7,qwen3.5:0.8b,,4048,3400,none,False,191,3905,416500000,303134023000,303629639500,305.697637,0.4165,12.8821,0.0,,
+20270101_161820,2027-01-01T19:34:41,full,a,4,8,Turn 8,qwen3.5:0.8b,,4048,3400,none,False,208,3886,456015000,295327901000,295875819900,297.926839,0.456015,13.1583,0.0,,
+20270101_161820,2027-01-01T19:39:44,full,a,4,9,Turn 9,qwen3.5:0.8b,,4048,3400,none,False,226,3870,470985000,300806001000,301348562500,303.388906,0.470985,12.8654,0.0,,
+20270101_161820,2027-01-01T19:44:35,full,a,4,10,Turn 10,qwen3.5:0.8b,,4048,3400,none,False,251,3845,554364000,287901698000,288546808700,290.568278,0.554364,13.3553,0.0,,
+20270101_161820,2027-01-01T19:50:02,full,a,5,1,Turn 1,qwen3.5:0.8b,,4048,3400,none,False,65,4031,1089322000,324270828000,325437055600,327.501401,1.089322,12.431,0.0,,
+20270101_161820,2027-01-01T19:52:03,full,a,5,2,Turn 2,qwen3.5:0.8b,,4048,3400,none,False,82,1649,413106000,118064978000,118526781700,120.581182,0.413106,13.9669,0.0,36,
+20270101_161820,2027-01-01T19:56:53,full,a,5,3,Turn 3,qwen3.5:0.8b,,4048,3400,none,False,103,3991,494375000,287773179000,288337842600,290.360362,0.494375,13.8686,0.0,,
+20270101_161820,2027-01-01T20:02:22,full,a,5,4,Turn 4,qwen3.5:0.8b,,4048,3400,none,False,121,3975,509151000,326204359000,326778753300,328.847424,0.509151,12.1856,0.0,,
+20270101_161820,2027-01-01T20:07:32,full,a,5,5,Turn 5,qwen3.5:0.8b,,4048,3400,none,False,139,3957,442859000,307924089000,308440593900,310.496191,0.442859,12.8506,0.0,,
+20270101_161820,2027-01-01T20:12:41,full,a,5,6,Turn 6,qwen3.5:0.8b,,4048,3400,none,False,156,3940,413049000,305861813000,306344993100,308.397305,0.413049,12.8816,0.0,,
+20270101_161820,2027-01-01T20:17:51,full,a,5,7,Turn 7,qwen3.5:0.8b,,4048,3400,none,False,175,3921,449195000,307127783000,307637911000,309.658129,0.449195,12.7667,0.0,,
+20270101_161820,2027-01-01T20:22:36,full,a,5,8,Turn 8,qwen3.5:0.8b,,4048,3400,none,False,193,3903,422723000,282889255000,283371794500,285.406795,0.422723,13.7969,0.0,,
+20270101_161820,2027-01-01T20:27:26,full,a,5,9,Turn 9,qwen3.5:0.8b,,4048,3400,none,False,210,3886,451852000,287639732000,288152531400,290.217641,0.451852,13.51,0.0,,
+20270101_161820,2027-01-01T20:32:02,full,a,5,10,Turn 10,qwen3.5:0.8b,,4048,3400,none,False,235,3861,545416000,273247474999,273848477100,275.903183,0.545416,14.13,0.0,,
+20270101_161820,2027-01-01T20:34:37,full,b,1,1,passage,qwen3.5:0.8b,,4048,3400,none,False,665,2097,10262732000,142019156000,152616457000,154.673547,10.262732,14.7656,0.0,"I have read the passage. Key facts noted include Meera's location in Jaipur, her initial coffee machine investment of ₹85,000, price increase from ₹120 to ₹140 for cappuccino, hiring of barista Rohan in September for operational management, and decision not to launch delivery service due to operational complexity.",
+20270101_161820,2027-01-01T20:35:11,full,b,1,2,Q1,qwen3.5:0.8b,,4048,3400,none,False,766,463,1822099000,30420862000,32316905000,34.377361,1.822099,15.2198,0.0,I have read the passage. Key facts noted include Meera's location in Jaipur.,
+20270101_161820,2027-01-01T20:39:28,full,b,1,3,Q2,qwen3.5:0.8b,,4048,3400,none,False,817,3279,963317000,253379688000,254380097000,256.419055,0.963317,12.9411,0.0,,
+20270101_161820,2027-01-01T20:43:07,full,b,1,4,Q3,qwen3.5:0.8b,,4048,3400,none,False,849,2820,744424000,216866299000,217735712700,219.769111,0.744424,13.0034,0.0,"In July, no explicit reason for the price increase was mentioned in the text (though cost management context was noted).",
+20270101_161820,2027-01-01T20:47:13,full,b,1,5,Q4,qwen3.5:0.8b,,4048,3400,none,False,904,3191,1052181000,242575583000,243700390700,245.732847,1.052181,13.1547,0.0,,
+20270101_161820,2027-01-01T20:51:14,full,b,1,6,Q5,qwen3.5:0.8b,,4048,3400,none,False,936,3158,677666000,238365133000,239177038300,241.219221,0.677666,13.2486,0.0,,
+20270101_161820,2027-01-01T20:55:08,full,b,1,7,Q6,qwen3.5:0.8b,,4048,3400,none,False,967,3128,677645000,230939528000,231698966500,233.740799,0.677645,13.5447,0.0,,
+20270101_161820,2027-01-01T20:59:09,full,b,1,8,Q7,qwen3.5:0.8b,,4048,3400,none,False,1025,3071,1136851000,237541627000,238756988900,240.823803,1.136851,12.9283,0.0,,
+20270101_161820,2027-01-01T21:03:07,full,b,1,9,Q8,qwen3.5:0.8b,,4048,3400,none,False,1064,3030,826485000,235485642000,236407605800,238.459805,0.826485,12.867,0.0,,
+20270101_161820,2027-01-01T21:07:05,full,b,1,10,Q9,qwen3.5:0.8b,,4048,3400,none,False,1130,2966,1182854000,234116695000,235389877400,237.434801,1.182854,12.6689,0.0,,
+20270101_161820,2027-01-01T21:10:39,full,b,2,1,passage,qwen3.5:0.8b,,4048,3400,none,False,675,2645,9877712000,202348449000,212390011000,214.411656,9.877712,13.0715,0.0,"Received and acknowledged receipt of the passage. Key details included: Arjun established Precision Works in Coimbatore specializing in metal brackets; he invested ₹4,80,000 in machine capabilities for repetitive cutting; Kavita was hired to oversee quality checks and production coordination after delays were identified; pricing adjusted from ₹200 to ₹230 due to material cost increases.",
+20270101_161820,2027-01-01T21:11:02,full,b,2,2,Q1,qwen3.5:0.8b,,4048,3400,none,False,783,299,1920658000,19240566000,21281713000,23.313573,1.920658,15.5401,0.0,Arjun's manufacturing business was named **Precision Works** and it was established in **Coimbatore**.,
+20270101_161820,2027-01-01T21:12:28,full,b,2,3,Q2,qwen3.5:0.8b,,4048,3400,none,False,835,1290,962962000,82820862000,83819480300,85.893015,0.962962,15.5758,0.0,"- The computer-controlled cutting machine cost **₹4,80,000**.
+- It was intended to address the problem of producing components with **consistent dimensions** while reducing **material wastage**.",
+20270101_161820,2027-01-01T21:15:05,full,b,2,4,Q3,qwen3.5:0.8b,,4048,3400,none,False,908,2216,1307689000,152766798000,154145049100,156.209756,1.307689,14.5058,0.0,"Arjun increased the quoted price in **October** by an amount of **₹30**, rising from ₹200 to ₹230.",
+20270101_161820,2027-01-01T21:16:51,full,b,2,5,Q4,qwen3.5:0.8b,,4048,3400,none,False,973,1473,1146418000,103074270000,104289444200,106.343549,1.146418,14.2907,0.0,"Arjun declined a large customer opportunity that offered Precision Works a contract significantly increasing production volume. This decision related to his capacity management because fulfilling the contract would have required operating additional shifts and purchasing more machinery, whereas Arjun prioritized protecting existing commitments over expanding production beyond the workshop's current capabilities to ensure reliability.",
+20270101_161820,2027-01-01T21:19:42,full,b,2,6,Q5,qwen3.5:0.8b,,4048,3400,none,False,1064,2318,1532695000,167370102000,168972966100,171.013429,1.532695,13.8495,0.0,"Arjun hired Kavita in November, who was responsible for coordinating daily production, monitoring quality checks, and identifying delays before they affected delivery schedules.",
+20270101_161820,2027-01-01T21:20:06,full,b,2,7,Q6,qwen3.5:0.8b,,4048,3400,none,False,1125,303,1186971000,21050495000,22319177700,24.396474,1.186971,14.394,0.0,"Finished components were delayed **because of waiting for quality checks to be completed**, preventing products from being dispatched until that process was done.
+
+Kavita addressed this by **introducing an organized inspection schedule** and coordinating the quality team with production workers, which helped resolve delays and improved dispatch efficiency.",
+20270101_161820,2027-01-01T21:23:47,full,b,2,8,Q7,qwen3.5:0.8b,,4048,3400,none,False,1239,2857,1850553000,217006379000,218913966000,220.960006,1.850553,13.1655,0.0,,
+20270101_161820,2027-01-01T21:27:31,full,b,2,9,Q8,qwen3.5:0.8b,,4048,3400,none,False,1283,2812,892128000,220329493000,221305090600,223.383047,0.892128,12.7627,0.0,,
+20270101_161820,2027-01-01T21:30:46,full,b,2,10,Q9,qwen3.5:0.8b,,4048,3400,none,False,1347,2747,1202942000,191576375000,192889341500,194.94691,1.202942,14.3389,0.0,,
+20270101_161820,2027-01-01T21:32:43,full,b,3,1,passage,qwen3.5:0.8b,,4048,3400,none,False,665,1424,9807849000,105240694000,115143552000,117.217243,9.807849,13.5309,0.0,I have read the passage carefully.,
+20270101_161820,2027-01-01T21:36:56,full,b,3,2,Q1,qwen3.5:0.8b,,4048,3400,none,False,701,3272,787439000,250716366000,251579428500,253.609258,0.787439,13.0506,0.0,Sunrise Health Centre; Nashik,
+20270101_161820,2027-01-01T21:40:02,full,b,3,3,Q2,qwen3.5:0.8b,,4048,3400,none,False,738,2563,750587000,183064311000,183891941600,185.963457,0.750587,14.0005,0.0,I will ask questions about it in the following turns. Reply briefly to acknowledge you have read it.,
+20270101_161820,2027-01-01T21:44:18,full,b,3,4,Q3,qwen3.5:0.8b,,4048,3400,none,False,788,3306,971583000,252319584000,253397149300,255.468087,0.971583,13.1024,0.0,,
+20270101_161820,2027-01-01T21:48:29,full,b,3,5,Q4,qwen3.5:0.8b,,4048,3400,none,False,821,3275,665116000,248824448000,249551100900,251.587949,0.665116,13.1619,0.0,,
+20270101_161820,2027-01-01T21:52:46,full,b,3,6,Q5,qwen3.5:0.8b,,4048,3400,none,False,857,3239,719181000,254131722000,254942989300,257.002316,0.719181,12.7454,0.0,,
+20270101_225835,2027-01-01T23:01:04,full,a,1,1,Turn 1,qwen3.5:2b,,4048,3400,none,False,66,1086,3083670000,136122211000,147630638500,149.724182,3.08367,7.9781,0.0,Acknowledged. Current tracking total is **12**. Please provide the next instruction or value.,
+20270101_225835,2027-01-01T23:01:42,full,a,1,2,Turn 2,qwen3.5:2b,,4048,3400,none,False,102,259,1508849000,34023292999,35709397900,37.764175,1.508849,7.6124,0.0,Updated total: **19**.,
+20270101_225835,2027-01-01T23:02:09,full,a,1,3,Turn 3,qwen3.5:2b,,4048,3400,none,False,126,186,1448362000,23714124000,25199532800,27.231569,1.448362,7.8434,0.0,"Calculation complete: $19 \times 3 = 57$.  
+Updated total: **57**.",
+20270101_225835,2027-01-01T23:03:23,full,a,1,4,Turn 4,qwen3.5:2b,,4048,3400,none,False,168,529,1747921000,69566165000,71370724700,73.414698,1.747921,7.6043,0.0,"Calculation complete: $57 - 9 = 48$.  
+Updated total: **48**.",
+20270101_225835,2027-01-01T23:04:02,full,a,1,5,Turn 5,qwen3.5:2b,,4048,3400,none,False,209,264,1937532000,35123452000,37119091300,39.164081,1.937532,7.5163,0.0,"Calculation complete: $48 \div 6 = 8$.  
+Updated total: **8**.",
+20270101_225835,2027-01-01T23:04:26,full,a,1,6,Turn 6,qwen3.5:2b,,4048,3400,none,False,249,169,1848896000,20465257000,22363803200,24.409085,1.848896,8.2579,0.0,"Calculation complete: $8 + 11 = 19$.  
+Updated total: **19**.",
+20270101_225835,2027-01-01T23:05:18,full,a,1,7,Turn 7,qwen3.5:2b,,4048,3400,none,False,289,375,1798847000,47531817000,49356254500,51.432315,1.798847,7.8895,0.0,"Calculation complete: $19 \times 2 = 38$.  
+Updated total: **38**.",
+20270101_225835,2027-01-01T23:05:58,full,a,1,8,Turn 8,qwen3.5:2b,,4048,3400,none,False,331,310,1567820000,37052049000,38670670400,40.716689,1.56782,8.3666,0.0,"Calculation complete: $38 - 5 = 33$.  
+Updated total: **33**.",
+20270101_225835,2027-01-01T23:07:10,full,a,1,9,Turn 9,qwen3.5:2b,,4048,3400,none,False,372,553,1963192000,67438384000,69455200300,71.497172,1.963192,8.2001,0.0,"Calculation complete: $33 \div 3 = 11$.  
+Updated total: **11**.",
+20270101_225835,2027-01-01T23:07:55,full,a,1,10,Turn 10,qwen3.5:2b,,4048,3400,none,False,421,331,2242307000,40584739000,42894934800,44.960276,2.242307,8.1558,0.0,11,
+20270101_225835,2027-01-01T23:10:11,full,b,1,1,passage,qwen3.5:2b,,4048,3400,none,False,665,868,23640023000,110050362000,133766606900,135.862232,23.640023,7.8873,0.0,I have read the passage and am ready for your questions.,
+20270101_225835,2027-01-01T23:10:45,full,b,1,2,Q1,qwen3.5:2b,,4048,3400,none,False,705,239,1562057000,30145680000,31776465400,33.842786,1.562057,7.9282,0.0,"The business is named **The Reading Room**, and it operates in **Jaipur**.",
+20270101_225835,2027-01-01T23:11:52,full,b,1,3,Q2,qwen3.5:2b,,4048,3400,none,False,755,503,2010468000,62928023000,64999970700,67.042183,2.010468,7.9933,0.0,"She purchased the commercial coffee machine for **₹85,000**. This equipment ensured a consistent quality of coffee that influenced customer satisfaction.",
+20270101_225835,2027-01-01T23:14:42,full,b,1,4,Q3,qwen3.5:2b,,4048,3400,none,False,817,1305,2669509000,165837355000,168553816600,170.629981,2.669509,7.8692,0.0,"Meera revised the cappuccino price in **July**.
+
+The change was prompted by a revision of the **wholesale rate for coffee beans**, which concerned the business's operational costs.",
+20270101_225835,2027-01-01T23:19:23,full,b,1,5,Q4,qwen3.5:2b,,4048,3400,none,False,887,2135,2791645000,276200493000,279083293800,281.166045,2.791645,7.7299,0.0,"Meera decided against launching a **food delivery service** due to the additional packaging, delivery commissions, and operational complexity. This decision aligned with her preference for prioritizing a consistent physical shop environment where customers could interact directly rather than relying on home ordering platforms.",
+20270101_225835,2027-01-01T23:25:17,full,b,1,6,Q5,qwen3.5:2b,,4048,3400,none,False,970,2640,3301960000,347900701000,351300623000,353.340747,3.30196,7.5884,0.0,"Rohan joined Meera's business in **September**. His arrival allowed her to spend more time **managing suppliers, monitoring expenses, and interacting with customers**.",
+20270101_225835,2027-01-01T23:26:41,full,b,1,7,Q6,qwen3.5:2b,,4048,3400,none,False,1033,627,2719234000,79732899000,82534390000,84.591339,2.719234,7.8638,0.0,"Inconsistent drink preparation was causing customers to complain and occasionally leave without placing another order. In response, Meera introduced standard preparation procedures and trained the staff to follow them consistently.",
+20270101_225835,2027-01-01T23:29:12,full,b,1,8,Q7,qwen3.5:2b,,4048,3400,none,False,1126,1120,3852644000,144287488000,148208223700,150.261045,3.852644,7.7623,0.0,"**Additional Revenue Calculation:**
+*   **Difference in Price per Cappuccino:** ₹140 (revised) - ₹120 (original) = ₹20
+*   **Total Additional Revenue:** 50 × ₹20 = **₹1,000**
+
+**Reason for Change:**
+Meera considered the price change necessary because her coffee bean supplier **revised the wholesale rate**, increasing the cost of raw materials. This adjustment allowed her to cover these rising costs while maintaining customer satisfaction and business viability.",
+20270101_225835,2027-01-01T23:32:43,full,b,1,9,Q8,qwen3.5:2b,,4048,3400,none,False,1277,1593,5823852000,203719901000,209625763800,211.699601,5.823852,7.8196,0.0,"Meera rejected food delivery service because it added packaging costs, commissions, and operational complexity, which conflicted with her preference for a simple physical space. She hired Rohan in September to handle growing operational workload—managing orders, preparing drinks, and shop maintenance. Both decisions align with her preference to maintain efficiency and quality control without adding external logistical layers or overburdening her directly managed operations.",
+20270101_225835,2027-01-01T23:38:46,full,b,1,10,Q9,qwen3.5:2b,,4048,3400,none,False,1423,2673,5885824000,354723151000,360705471800,362.762582,5.885824,7.5355,0.0,,
+20270101_225835,2027-01-01T23:40:43,truncate,a,1,1,Turn 1,qwen3.5:2b,,4048,3400,none,False,66,915,3026762000,111345331000,114454204800,116.506464,3.026762,8.2177,0.0,Understood. The tracking total begins at 12.,
+20270101_225835,2027-01-01T23:42:04,truncate,a,1,2,Turn 2,qwen3.5:2b,,4048,3400,none,False,95,640,1404332000,77641573000,79089678200,81.142212,1.404332,8.243,0.0,Total updated to 19.,
+20270101_225835,2027-01-01T23:42:37,truncate,a,1,3,Turn 3,qwen3.5:2b,,4048,3400,none,False,119,204,1467893000,29622144000,31135935400,33.203631,1.467893,6.8867,0.0,Total updated to 57.,
+20270101_225835,2027-01-01T23:43:03,truncate,a,1,4,Turn 4,qwen3.5:2b,,4048,3400,none,False,144,184,1294914000,22337057000,23675634100,25.729945,1.294914,8.2374,0.0,Total updated to 48.,
+20270101_225835,2027-01-01T23:44:37,truncate,a,1,5,Turn 5,qwen3.5:2b,,4048,3400,none,False,169,723,1282564000,90484558000,91831703100,93.911835,1.282564,7.9903,0.0,Total updated to 8.,
+20270101_225835,2027-01-01T23:45:16,truncate,a,1,6,Turn 6,qwen3.5:2b,,4048,3400,none,False,193,297,1229304000,36055524000,37333637000,39.38901,1.229304,8.2373,0.0,Total updated to 19.,
+20270101_225835,2027-01-01T23:46:09,truncate,a,1,7,Turn 7,qwen3.5:2b,,4048,3400,none,False,217,390,1253472000,49441545000,50755657100,52.811174,1.253472,7.8881,0.0,Total updated to 38.,
+20270101_225835,2027-01-01T23:46:54,truncate,a,1,8,Turn 8,qwen3.5:2b,,4048,3400,none,False,242,327,1195749000,41339084000,42615909200,44.677376,1.195749,7.9102,0.0,Total updated to 33.,
+20270101_225835,2027-01-01T23:47:42,truncate,a,1,9,Turn 9,qwen3.5:2b,,4048,3400,none,False,267,364,1414153000,44978863000,46440383400,48.492099,1.414153,8.0927,0.0,Total updated to 11.,
+20270101_225835,2027-01-01T23:48:25,truncate,a,1,10,Turn 10,qwen3.5:2b,,4048,3400,none,False,299,326,1503103000,39231080000,40807946100,42.866998,1.503103,8.3097,0.0,11,
+20270101_225835,2027-01-01T23:50:20,truncate,b,1,1,passage,qwen3.5:2b,,4048,3400,none,False,665,881,299982000,112233522000,112746471500,114.812698,0.299982,7.8497,0.0,"Acknowledged. I have read the text detailing Meera's business venture ""The Reading Room"" in Jaipur.",
+20270101_225835,2027-01-01T23:52:11,truncate,b,1,2,Q1,qwen3.5:2b,,4048,3400,none,False,716,842,2436468000,106308708000,108824169800,110.872256,2.436468,7.9203,0.0,"Meera's business is called **The Reading Room**, and it operates in **Jaipur**.",
+20270101_225835,2027-01-01T23:53:33,truncate,b,1,3,Q2,qwen3.5:2b,,4048,3400,none,False,768,612,1986550000,78253689000,80337525500,82.392063,1.98655,7.8207,0.0,"The cost was **₹85,000**, and it served as a crucial investment to ensure the **quality and consistency of the coffee**, which directly influenced customer satisfaction.",
+20270101_225835,2027-01-01T23:57:11,truncate,b,1,4,Q3,qwen3.5:2b,,4048,3400,none,False,837,1648,2938724000,212784131000,215779558800,217.817509,2.938724,7.7449,0.0,"In **July**, Meera raised the regular cappuccino price from ₹120 to ₹140. This change was made because the cost of coffee beans became a concern following her supplier's revised wholesale rate.",
+20270101_225835,2027-01-02T00:00:14,truncate,b,1,5,Q4,qwen3.5:2b,,4048,3400,none,False,914,1389,2729461000,178725731000,181550862700,183.631694,2.729461,7.7717,0.0,Meera decided against pursuing a **food delivery service**. This decision aligned with her preferred customer experience because she valued improving the quality of the physical visit over adding convenience fees or complexity associated with home ordering. She prioritized the quiet atmosphere and in-person service rather than relying on platforms that might compromise it with packaging and delivery charges.,
+20270101_225835,2027-01-02T00:05:18,truncate,b,1,6,Q5,qwen3.5:2b,,4048,3400,none,False,1011,2192,4692213000,296542378000,301332610500,303.398098,4.692213,7.3919,0.0,"Rohan joined Meera's business in **September**. His arrival helped address the operational difficulty that arose as Meera found she was simultaneously managing orders, preparing drinks, and maintaining the shop, which made handling those tasks difficult during periods of growing customer numbers.",
+20270101_225835,2027-01-02T00:06:31,truncate,b,1,7,Q6,qwen3.5:2b,,4048,3400,none,False,1093,524,3425404000,67605925000,71128787700,73.183216,3.425404,7.7508,0.0,"Inconsistent drink preparation was causing customers to complain and occasionally leave without placing another order. In response, Meera introduced **standard preparation procedures** and trained the staff to follow them consistently.",
+20270101_225835,2027-01-02T00:10:06,truncate,b,1,8,Q7,qwen3.5:2b,,4048,3400,none,False,1188,1589,3399683000,209601495000,213062283100,215.105327,3.399683,7.5811,0.0,"**Additional Revenue:** ₹1,000  
+(₹20 increase per unit × 50 units)
+
+Meera considered this change necessary because her supplier had revised the wholesale rate for coffee beans, impacting costs and necessitating a price adjustment to maintain profitability or cover expenses.",
+20270101_225835,2027-01-02T00:16:31,truncate,b,1,9,Q8,qwen3.5:2b,,4048,3400,none,False,1286,2706,4086024000,378622246000,382802103600,384.871337,4.086024,7.147,0.0,"Meera's decision against food delivery and her subsequent hiring of Rohan were both strategic responses to increasing operational demands driven by growth in customer numbers. Her decision to reject food delivery service was made specifically because she wanted to improve the quality of the physical visit experience while avoiding the added complexity, packaging costs, and commissions associated with home ordering. By prioritizing the in-person customer journey over online sales models during this phase, she kept her focus on controlling operations within the shop.
+
+However, as customer numbers increased and she realized that managing orders, preparing drinks, and maintaining the shop simultaneously was becoming difficult, hiring Rohan allowed her to address the internal capacity limits of these core operational tasks. The decision against delivery service reinforced her preference for a stable physical experience model, while hiring Rohan provided the manpower necessary to handle that growing volume and complexity within her business structure.",
+20270101_225835,2027-01-02T00:19:14,truncate,b,1,10,Q9,qwen3.5:2b,,4048,3400,none,False,1524,1236,8357096000,152717117000,161227780000,163.29911,8.357096,8.0934,0.0,"**Total Revenue:** ₹14,000 (100 units × ₹140)  
+**Percentage of Purchase Cost:** ~16.5% (₹14,000 ÷ ₹85,000 × 100)
+
+This calculation alone does not establish profitability because revenue is merely the top-line income. Profitability requires accounting for all expenses, such as cost of goods sold (coffee beans), utilities, rent, staffing costs (including Rohan's wages), and maintenance. A low percentage suggests that while margins are manageable relative to capital, it does not guarantee a healthy bottom line without verifying whether total operating costs are being covered by this income before determining net profit or loss.",
+20270101_225835,2027-01-02T00:20:41,compact,a,1,1,Turn 1,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,66,814,1758563000,82540460000,84345672500,86.401908,1.758563,9.8618,0.0,Acknowledged. Starting total: 12.,
+20270101_225835,2027-01-02T00:21:30,compact,a,1,2,Turn 2,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,93,450,894996000,45846266000,46776453100,48.858874,0.894996,9.8154,0.0,New total: 19.,
+20270101_225835,2027-01-02T00:22:21,compact,a,1,3,Turn 3,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,117,476,842340000,48247870000,49123459300,51.177905,0.84234,9.8657,0.0,Updated total: 57.,
+20270101_225835,2027-01-02T00:23:55,compact,a,1,4,Turn 4,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,142,895,860853000,91571516000,92466608600,94.523973,0.860853,9.7738,0.0,Updated total: 48.,
+20270101_225835,2027-01-02T00:26:29,compact,a,1,5,Turn 5,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,167,1469,1148846000,150421567000,151619128100,153.649094,1.148846,9.7659,0.0,Updated total: 8.,
+20270101_225835,2027-01-02T00:27:25,compact,a,1,6,Turn 6,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,191,522,815880000,52823601000,53678586100,55.730892,0.81588,9.8819,0.0,Updated total: 19.,
+20270101_225835,2027-01-02T00:27:59,compact,a,1,7,Turn 7,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,215,311,837939000,31214571000,32083820300,34.101363,0.837939,9.9633,0.0,Updated total: 38.,
+20270101_225835,2027-01-02T00:28:37,compact,a,1,8,Turn 8,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,240,356,871028000,35738101000,36636930000,38.686626,0.871028,9.9614,0.0,Updated total: 33.,
+20270101_225835,2027-01-02T00:30:02,compact,a,1,9,Turn 9,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,265,805,931290000,81589450000,82549230800,84.588152,0.93129,9.8665,0.0,Updated total: 11.,
+20270101_225835,2027-01-02T00:30:43,compact,a,1,10,Turn 10,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,297,352,1127899000,37756648000,38925255400,40.993791,1.127899,9.3229,0.0,11,
+20270101_225835,2027-01-02T00:33:09,compact,b,1,1,passage,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,665,1387,198766000,143783083000,144108658900,146.144379,0.198766,9.6465,0.0,Acknowledged. I have read and understood the passage regarding Meera's business in Jaipur.,
+20270101_225835,2027-01-02T00:33:51,compact,b,1,2,Q1,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,712,374,1399633000,38341046000,39854228400,41.881613,1.399633,9.7546,0.0,"The business is called **The Reading Room**, and it operates in **Jaipur**.",
+20270101_225835,2027-01-02T00:35:10,compact,b,1,3,Q2,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,762,730,1640660000,75196028000,76872031400,78.926592,1.64066,9.708,0.0,"The equipment cost **₹85,000**. It served as a major investment to ensure the quality and consistency of coffee, which directly influenced customer satisfaction.",
+20270101_225835,2027-01-02T00:36:25,compact,b,1,4,Q3,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,828,691,1813347000,71235617000,73082242600,75.127736,1.813347,9.7002,0.0,Meera revised the pricing in **July**. The change was driven by the increased cost of coffee beans due to a revision in her supplier's wholesale rate.,
+20270101_225835,2027-01-02T00:38:45,compact,b,1,5,Q4,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,891,1299,1897013000,135908984000,137836902900,139.883057,1.897013,9.5579,0.0,"Meera decided against launching a food delivery service. This decision aligned with her preferred customer experience because she valued a simple, quiet environment focused on physical visits rather than increasing operational complexity and costs associated with remote ordering and logistics.",
+20270101_225835,2027-01-02T00:43:55,compact,b,1,6,Q5,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,967,2852,1994044000,305764257000,307815325200,309.872735,1.994044,9.3274,0.0,"Rohan joined Meera's business in September to help with managing orders, preparing drinks, and maintaining the shop simultaneously.",
+20270101_225835,2027-01-02T00:46:42,compact,b,1,7,Q6,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,1022,1549,1821650000,162746980000,164635375400,166.681963,1.82165,9.5178,0.0,"Inconsistent drink preparation caused customers to complain and occasionally leave without placing another order. To address this, Meera introduced standard preparation procedures and trained her staff to follow them consistently.",
+20270101_225835,2027-01-02T00:50:30,compact,b,1,8,Q7,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,1115,2040,3525534000,222911311000,226512263100,228.550532,3.525534,9.1516,0.0,"Meera increased the price of a regular cappuccino from ₹120 to ₹140 due to concerns over rising coffee bean costs (supplier wholesale rate revision).
+
+**Additional Revenue Calculation:**
+*   Price increase per unit: ₹20 (₹140 - ₹120)
+*   Quantity sold at revised price: 50 units
+*   Additional revenue generated: **₹1,000**
+
+Meera considered this necessary to offset the higher cost of coffee beans and maintain profitability given her supplier's rate revision.",
+20270101_225835,2027-01-02T00:55:23,compact,b,1,9,Q8,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,1271,2640,4047196000,286639383000,290752606900,292.813513,4.047196,9.2102,0.0,"Meera rejected food delivery because she viewed it as adding unnecessary complexity (packaging, commissions) to her preferred physical experience model. This decision aligned with her preference for an atmosphere-focused business over remote ordering. Prior to hiring Rohan, Meera had already identified that managing high volumes involved significant difficulties with order preparation and maintenance. Therefore, while the rejection of delivery highlighted a choice against expanding into new service layers, it also reinforced her strategic approach: relying on improved staff consistency rather than adding logistical complexity to handle growth.",
+20270101_225835,2027-01-02T00:58:43,compact,b,1,10,Q9,qwen3.5:2b,qwen3.5:2b,4048,3400,none,False,1440,1812,4519899000,193105480000,197694120400,199.729092,4.519899,9.3835,0.0,"**Calculation:**
+*   Revenue from 100 cappuccinos at ₹140 each = ₹14,000
+*   Percentage of coffee machine cost (₹85,000) = (14,000 / 85,000) * 100 ≈ **16.5%**
+
+**Why this doesn't establish profitability:**
+While this percentage indicates that only about 16.5% of the machine's cost is recovered from sales alone, it does not determine profitability for several reasons:
+1.  **Missing Expenses:** Profitability depends on covering fixed costs (e.g., rent, utilities) and operational costs (ingredients, labor). The shop still incurs other expenses that can reduce net income to zero or negative even if revenue covers a portion of the machine cost.
+2.  **Capital Cost vs. Revenue:** Repaying the ₹85,000 investment is just one line item. The majority of operational cash flow will be consumed by ingredients, rent, and labor. Even at this margin, there might not be enough turnover to cover all necessary costs over time.
+3.  **Break-even Analysis:** This calculation shows sales relative to equipment cost but does not compare against the break-even point or net profit margins required to sustain the small business model Meera envisioned.",
+20270102_095502,2027-01-02T09:55:29,full,b,1,1,passage,qwen3.5:2b,,2048,1100,none,False,672,13,18829940000,1311074000,25555995400,27.605349,18.82994,9.9155,0.0,I have read the passage carefully. Please ask your questions.,,0
+20270102_095502,2027-01-02T09:55:36,full,b,1,2,Q1,qwen3.5:2b,,2048,1100,none,False,712,18,1813681000,2542400000,4402235100,6.439024,1.813681,7.0799,0.0,"The business is called **The Reading Room**, and it operates in **Jaipur**.",,0
+20270102_095502,2027-01-02T09:55:45,full,b,1,3,Q2,qwen3.5:2b,,2048,1100,none,False,762,38,2007374000,4585168000,6622909500,8.697205,2.007374,8.2876,0.0,"The equipment cost ₹85,000. It was a commercial coffee machine designed for quality consistency and reliability without frequent repairs, serving as a core investment to ensure customer satisfaction.",,0
+20270102_095502,2027-01-02T09:55:52,full,b,1,4,Q3,qwen3.5:2b,,2048,1100,none,False,831,37,2229026000,3647357000,5906648500,7.932892,2.229026,10.1443,0.0,"Meera revised the cappuccino price in **July**. The reason was that her supplier had revised the wholesale rate for coffee beans, necessitating a price increase to maintain profitability.",,0
+20270102_095502,2027-01-02T09:56:01,full,b,1,5,Q4,qwen3.5:2b,,2048,1100,none,False,899,42,1921187000,4572516000,6522938000,8.582695,1.921187,9.1853,0.0,"Meera decided against launching a food delivery service. This aligned with her preference for an immersive physical environment where customers could enjoy the atmosphere, read, or meet friends, rather than relying on home-based ordering.",,0
+20270102_095502,2027-01-02T09:56:09,full,b,1,6,Q5,qwen3.5:2b,,2048,1100,none,False,972,40,2041284000,4199020999,6273472500,8.322247,2.041284,9.526,0.0,"Rohan joined in **September**. His arrival addressed the need to manage orders, prepare drinks, and maintain shop operations simultaneously, allowing Meera to focus on suppliers, expenses, and customer interactions.",,0
+20270102_095502,2027-01-02T09:56:17,full,b,1,7,Q6,qwen3.5:2b,,2048,1100,none,False,1042,36,1862756000,3572324000,5466262300,7.500182,1.862756,10.0775,0.0,"Inconsistent drink preparation caused customers to complain and leave without placing another order. In response, Meera introduced **standardized preparation procedures** and trained staff to follow them consistently.",,0
+20270102_095502,2027-01-02T09:56:33,full,b,1,8,Q7,qwen3.5:2b,,2048,1100,none,False,1135,103,2556959000,11302605000,13891976200,15.925247,2.556959,9.1129,0.0,"At the **original price (₹120)**, 50 cappuccinos would generate **₹6,000**.
+At the **revised price (₹140)**, 50 cappuccinos would generate **₹7,000**.
+The additional revenue generated is **₹1,000**.
+
+Meera considered this change necessary because her supplier had revised the wholesale rate for coffee beans, forcing a price increase to maintain profitability.",,0
+20270102_095502,2027-01-02T09:56:46,full,b,1,9,Q8,qwen3.5:2b,,2048,1100,none,False,1276,69,3626393000,7188034000,10848438800,12.902055,3.626393,9.5993,0.0,"Meera decided against delivery because managing orders and preparing drinks simultaneously was becoming too difficult, leading to inconsistent preparation that caused complaints. This operational bottleneck directly prompted her to hire **Rohan** in September to handle those tasks. Therefore, the decision not to launch delivery was a direct response to the operational strain she faced before bringing on new staff.",,0
+20270102_095502,2027-01-02T09:57:05,full,b,1,10,Q9,qwen3.5:2b,,2048,1100,none,False,1410,126,3815905000,12942725000,16797110500,18.841427,3.815905,9.7352,0.0,"**Total Revenue:** ₹14,000 (100 × ₹140).
+**Percentage of Machine Cost:** 16.5% (₹14,000 ÷ ₹85,000).
+
+This calculation alone cannot establish profitability because it only accounts for **revenue**, not **expenses**. The shop's true profit depends on subtracting all costs, including the machine purchase price, labor (Rohan), rent, utilities, and food costs. A high revenue percentage relative to a large fixed cost does not guarantee that total expenses are covered by sales.",,0
+20270102_095502,2027-01-02T09:57:08,truncate,b,1,1,passage,qwen3.5:2b,,2048,1100,none,False,672,13,199507000,1215794000,1458621300,3.528621,0.199507,10.6926,0.0,I have read the passage carefully. Please ask your questions.,,0
+20270102_095502,2027-01-02T09:57:13,truncate,b,1,2,Q1,qwen3.5:2b,,2048,1100,none,False,712,18,1516647000,1774699000,3331317500,5.387055,1.516647,10.1426,0.0,"The business is called **The Reading Room**, and it operates in **Jaipur**.",,0
+20270102_095502,2027-01-02T09:57:21,truncate,b,1,3,Q2,qwen3.5:2b,,2048,1100,none,False,762,38,1739933000,3903337000,5672916800,7.72647,1.739933,9.7353,0.0,"The equipment cost ₹85,000. It was a commercial coffee machine designed for quality consistency and reliability without frequent repairs, serving as a core investment to ensure customer satisfaction.",,0
+20270102_095502,2027-01-02T09:57:29,truncate,b,1,4,Q3,qwen3.5:2b,,2048,1100,none,False,831,37,2026279000,3899502000,5951598400,8.004339,2.026279,9.4884,0.0,"Meera revised the cappuccino price in **July**. The reason was that her supplier had revised the wholesale rate for coffee beans, necessitating a price increase to maintain profitability.",,0
+20270102_095502,2027-01-02T09:57:37,truncate,b,1,5,Q4,qwen3.5:2b,,2048,1100,none,False,899,42,1919229000,4252486000,6198725100,8.261674,1.919229,9.8766,0.0,"Meera decided against launching a food delivery service. This aligned with her preference for an immersive physical environment where customers could enjoy the atmosphere, read, or meet friends, rather than relying on home-based ordering.",,0
+20270102_095502,2027-01-02T09:57:46,truncate,b,1,6,Q5,qwen3.5:2b,,2048,1100,none,False,972,40,2009985000,4291523000,6329148900,8.380139,2.009985,9.3207,0.0,"Rohan joined in **September**. His arrival addressed the need to manage orders, prepare drinks, and maintain shop operations simultaneously, allowing Meera to focus on suppliers, expenses, and customer interactions.",,0
+20270102_095502,2027-01-02T09:58:05,truncate,b,1,7,Q6,qwen3.5:2b,,2048,1100,truncate,True,222,108,5646618000,11048766000,16734129600,18.809911,5.646618,9.7748,0.0,"Inconsistent drink preparation stemmed from Rohan's initial role as a barista who lacked experience with the specific equipment and recipes required for the shop's signature beverages. This led to frequent customer complaints regarding taste and consistency.
+
+To address this, Meera introduced a strict operational change: she assigned Rohan exclusively to **preparing drinks** while she focused on sourcing ingredients, managing finances, and handling customer interactions. This separation of duties ensured that every drink was made by the same skilled hands under consistent supervision, eliminating the variability in quality.",,0
+20270102_095502,2027-01-02T09:58:35,truncate,b,1,8,Q7,qwen3.5:2b,,2048,1100,none,False,387,233,4189096999,23804217000,28013905200,30.070463,4.189097,9.7882,0.0,"Based on the context of the previous turns (where Rohan initially prepared drinks inconsistently and customers complained), here is the analysis:
+
+**Revenue Calculation**
+*   **Original Price:** $10.00 per cappuccino.
+*   **Revised Price:** $12.50 per cappuccino.
+*   **Difference per unit:** $2.50.
+*   **Total Additional Revenue (50 units):** 50 × $2.50 = **$125.00**.
+
+**Reason for the Change**
+Meera likely considered this change necessary because the **inconsistent drink preparation** caused significant customer complaints and potential loss of reputation. By raising the price, she aimed to:
+1.  **Cover Costs:** Offset the increased cost of ingredients (which may have risen due to supply chain issues) and Rohan's new role as a dedicated barista.
+2.  **Discourage Low-Quality Orders:** The higher barrier to entry would discourage customers from ordering drinks made by inexperienced hands, thereby protecting the shop's brand integrity and ensuring consistent quality.",,0
+20270102_095502,2027-01-02T09:59:07,truncate,b,1,9,Q8,qwen3.5:2b,,2048,1100,none,False,658,223,6562384000,23523193000,30111919000,32.165974,6.562384,9.48,0.0,"Meera decided against pursuing a food delivery service because her business model was built around an **immersive physical environment** where customers could read, meet friends, or socialize in person. Delivery would have disrupted this core experience by removing the immediate, shared atmosphere and forcing customers to rely on home-based ordering.
+
+This decision directly relates to the operational challenges she faced before hiring Rohan:
+*   **The Challenge:** The shop struggled with inconsistent drink preparation due to Rohan's lack of experience with specific equipment and recipes. This inconsistency led to customer complaints and a loss of trust in the product quality.
+*   **The Connection:** Meera realized that without a dedicated, skilled barista (like Rohan) to ensure consistent quality, her business could not sustain itself or maintain its reputation. By hiring Rohan specifically to handle drink preparation, she solved the operational flaw that threatened her physical experience model.
+
+In essence, the decision against delivery was driven by the need for **consistency and atmosphere**, which required a dedicated staff member (Rohan) to manage the production side of the business effectively.",,0
+20270102_095502,2027-01-02T09:59:47,truncate,b,1,10,Q9,qwen3.5:2b,,2048,1100,none,False,946,283,8293062000,30083970000,38406123200,40.456858,8.293062,9.407,0.0,"**Revenue Calculation**
+*   **Quantity:** 100 cappuccinos
+*   **Revised Price:** $12.50 per unit
+*   **Total Revenue:** 100 × $12.50 = **$1,250.00**
+
+**Percentage of Coffee Machine Cost**
+*   *Note: The purchase cost of the coffee machine is not provided in the context.*
+*   Without knowing the specific cost of the machine, we cannot calculate this percentage. However, if we assume a typical commercial espresso machine costs between **$1,500 and $3,000**, the revenue would represent approximately **42% to 83%** of that single asset's cost.
+
+**Why This Calculation Alone Cannot Establish Profitability**
+This calculation only determines **gross sales revenue**. It does not account for:
+1.  **Cost of Goods Sold (COGS):** The actual cost of the milk, sugar, beans, and labor (Rohan's wages) required to make those drinks.
+2.  **Overhead Expenses:** Rent, utilities, marketing, and insurance.
+3.  **Net Profit:** Revenue minus all expenses. A shop could generate $1,250 in revenue while still operating at a loss if the cost of ingredients and labor exceeds that amount.",,0
+20270102_095502,2027-01-02T09:59:51,compact,b,1,1,passage,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,672,13,250657000,1316021000,1630188800,3.668206,0.250657,9.8783,0.0,I have read the passage carefully. Please ask your questions.,,0
+20270102_095502,2027-01-02T09:59:57,compact,b,1,2,Q1,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,712,18,1663866000,1898587000,3590477300,5.635688,1.663866,9.4807,0.0,"The business is called **The Reading Room**, and it operates in **Jaipur**.",,0
+20270102_095502,2027-01-02T10:00:05,compact,b,1,3,Q2,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,762,38,2054069000,4153408999,6238088300,8.284789,2.054069,9.1491,0.0,"The equipment cost ₹85,000. It was a commercial coffee machine designed for quality consistency and reliability without frequent repairs, serving as a core investment to ensure customer satisfaction.",,0
+20270102_095502,2027-01-02T10:00:14,compact,b,1,4,Q3,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,831,37,2279919000,4719614000,7038593100,9.059423,2.279919,7.8396,0.0,"Meera revised the cappuccino price in **July**. The reason was that her supplier had revised the wholesale rate for coffee beans, necessitating a price increase to maintain profitability.",,0
+20270102_095502,2027-01-02T10:00:23,compact,b,1,5,Q4,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,899,42,2623430000,4554229000,7213698100,9.276755,2.62343,9.2222,0.0,"Meera decided against launching a food delivery service. This aligned with her preference for an immersive physical environment where customers could enjoy the atmosphere, read, or meet friends, rather than relying on home-based ordering.",,0
+20270102_095502,2027-01-02T10:00:30,compact,b,1,6,Q5,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,972,40,215555000,3988123000,4261277500,6.30223,0.215555,10.0298,0.0,"Rohan joined in **September**. His arrival addressed the need to manage orders, prepare drinks, and maintain shop operations simultaneously, allowing Meera to focus on suppliers, expenses, and customer interactions.",,0
+20270102_095502,2027-01-02T10:01:55,compact,b,1,7,Q6,qwen3.5:2b,qwen3.5:2b,2048,1100,compact,True,562,48,14807694000,4900900000,19763182800,21.813493,14.807694,9.7941,64.033264,"Inconsistent drink preparation led to customer complaints because the quality varied from order to order, undermining the reliability of the shop's reputation. To address this, Meera implemented **standardized preparation procedures** to ensure consistency and improve overall satisfaction.","CURRENT STATE (exact numbers, total, decisions)
+*   Business Name: The Reading Room
+*   Location: Jaipur
+*   Initial Equipment Cost: ₹85,000 (Commercial Coffee Machine)
+*   Cappuccino Price Revision Date: July
+*   Cappuccino Price Change Amount: ₹20 (₹120 to ₹140)
+*   Staff Hired: Rohan (Barista) in September
+*   Operational Strategy: Focus on physical shop experience, standard preparation procedures, and loyal customer base; no delivery service launched.
+
+DECISIONS MADE
+*   Established The Reading Room in Jaipur with a simple interior design.
+*   Purchased a commercial coffee machine for ₹85,000 to ensure quality consistency and reliability.
+*   Raised cappuccino price from ₹120 to ₹140 in July due to supplier wholesale rate revision.
+*   Hired barista Rohan in September to manage operations and customer interactions.
+*   Implemented standard preparation procedures to reduce complaints and improve satisfaction.
+*   Decided against launching a food delivery service despite friend suggestions.
+
+OPEN TODOS
+*   None specified.
+
+KEY FACTS
+*   Meera's goal: Create a neighborhood library atmosphere rather than a conventional coffee shop.
+*   Customer base: Small but loyal, consisting mainly of freelancers and students.
+*   Revenue driver: Quality and environment; longer visits did not guarantee higher sales initially.
+*   Operational lesson: Inconsistent drink preparation caused complaints; standardization improved satisfaction.",0
+20270102_095502,2027-01-02T10:02:20,compact,b,1,8,Q7,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,667,179,3084448000,19551497000,22662438800,24.705724,3.084448,9.1553,0.0,"**Revenue Calculation:**
+*   **Original Price:** ₹120 per cappuccino.
+*   **Revised Price:** ₹140 per cappuccino.
+*   **Difference per unit:** ₹20.
+*   **Total Additional Revenue (50 units):** 50 × ₹20 = **₹1,000**.
+
+**Reason for the Change:**
+Meera likely considered this change necessary due to a **supplier wholesale rate revision**, which forced her to increase prices to maintain profitability or cover costs. However, she realized that simply raising prices without adjusting the product quality would alienate her loyal customer base and damage the shop's reputation. By increasing the price while simultaneously standardizing preparation (as noted in previous turns), she aimed to preserve revenue streams while ensuring customers received consistent, high-quality drinks that matched their expectations.",,0
+20270102_095502,2027-01-02T10:02:46,compact,b,1,9,Q8,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,884,160,5604067000,18240200000,23875109600,25.926978,5.604067,8.7718,0.0,"Meera decided against launching a food delivery service because her primary operational challenge was **inconsistent drink preparation**, which caused customer complaints and eroded trust in the shop's quality.
+
+The relationship between these two decisions is one of **cause and corrective action**:
+1.  **The Problem:** Without standardized procedures, customers received different drinks every time they visited, leading to dissatisfaction.
+2.  **The Solution (Rohan):** Hiring Rohan was essential to implement those standardization procedures immediately.
+3.  **The Result:** Once the shop had a reliable, consistent experience (addressed by Rohan), Meera felt confident enough to expand her service model. She could now offer delivery services without fear of quality degradation or customer complaints, as the core product reliability was already secured.",,0
+20270102_095502,2027-01-02T10:03:27,compact,b,1,10,Q9,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,1109,310,6058770000,32497921000,38592990700,40.632445,6.05877,9.5391,0.0,"**Revenue Calculation:**
+*   **Quantity Sold:** 100 cappuccinos.
+*   **Revised Price per Unit:** ₹140.
+*   **Total Revenue:** 100 × ₹140 = **₹14,000**.
+
+**Percentage of Purchase Cost:**
+*   **Cost of Coffee Machine:** ₹85,000.
+*   **Calculation:** (₹14,000 / ₹85,000) × 100 ≈ **16.47%**.
+
+**Why This Calculation Alone Cannot Establish Profitability:**
+While this shows that the revenue from cappuccinos covers roughly 16.5% of the initial equipment cost, it does not determine overall profitability for three key reasons:
+1.  **Missing Variable Costs:** The calculation ignores operational expenses such as Rohan's wages (₹20/day), electricity, rent, and waste.
+2.  **Fixed vs. Variable Mix:** It assumes all revenue comes from the cappuccino price increase, ignoring that other items (like tea or pastries) likely contribute significantly to the total turnover but are not part of this specific math.
+3.  **Break-Even Analysis:** Profitability depends on whether Total Revenue exceeds Total Costs (Revenue - Expenses). A shop can generate ₹14,000 in revenue while still operating at a loss if its daily overheads exceed that amount.",,0
+20270102_102604,2027-01-02T10:26:31,full,b,1,1,passage,qwen3.5:2b,,2048,1100,none,False,672,13,18982988000,1294990000,25505154100,27.592012,18.982988,10.0387,0.0,I have read the passage carefully. Please ask your questions.,,0
+20270102_102604,2027-01-02T10:26:37,full,b,1,2,Q1,qwen3.5:2b,,2048,1100,none,False,712,18,1515866000,1861113000,3422867200,5.491354,1.515866,9.6716,0.0,"The business is called **The Reading Room**, and it operates in **Jaipur**.",,0
+20270102_102604,2027-01-02T10:26:45,full,b,1,3,Q2,qwen3.5:2b,,2048,1100,none,False,762,38,1652378000,4346739000,6025344500,8.042341,1.652378,8.7422,0.0,"The equipment cost ₹85,000. It was a commercial coffee machine designed for quality consistency and reliability without frequent repairs, serving as a core investment to ensure customer satisfaction.",,0
+20270102_102604,2027-01-02T10:26:53,full,b,1,4,Q3,qwen3.5:2b,,2048,1100,none,False,831,37,2721168000,3786937000,6541501200,8.587835,2.721168,9.7704,0.0,"Meera revised the cappuccino price in **July**. The reason was that her supplier had revised the wholesale rate for coffee beans, necessitating a price increase to maintain profitability.",,0
+20270102_102604,2027-01-02T10:27:02,full,b,1,5,Q4,qwen3.5:2b,,2048,1100,none,False,899,42,1803417000,4314544000,6155777200,8.191039,1.803417,9.7345,0.0,"Meera decided against launching a food delivery service. This aligned with her preference for an immersive physical environment where customers could enjoy the atmosphere, read, or meet friends, rather than relying on home-based ordering.",,0
+20270102_102604,2027-01-02T10:27:10,full,b,1,6,Q5,qwen3.5:2b,,2048,1100,none,False,972,40,2094023000,4159142000,6287928700,8.311341,2.094023,9.6174,0.0,"Rohan joined in **September**. His arrival addressed the need to manage orders, prepare drinks, and maintain shop operations simultaneously, allowing Meera to focus on suppliers, expenses, and customer interactions.",,0
+20270102_102604,2027-01-02T10:27:18,full,b,1,7,Q6,qwen3.5:2b,,2048,1100,none,False,1042,36,2090179000,3827039000,5950833000,8.008641,2.090179,9.4068,0.0,"Inconsistent drink preparation caused customers to complain and leave without placing another order. In response, Meera introduced **standardized preparation procedures** and trained staff to follow them consistently.",,0
+20270102_102604,2027-01-02T10:27:34,full,b,1,8,Q7,qwen3.5:2b,,2048,1100,none,False,1135,103,2960175000,11008735000,14007303000,16.032692,2.960175,9.3562,0.0,"At the **original price (₹120)**, 50 cappuccinos would generate **₹6,000**.
+At the **revised price (₹140)**, 50 cappuccinos would generate **₹7,000**.
+The additional revenue generated is **₹1,000**.
+
+Meera considered this change necessary because her supplier had revised the wholesale rate for coffee beans, forcing a price increase to maintain profitability.",,0
+20270102_102604,2027-01-02T10:27:49,full,b,1,9,Q8,qwen3.5:2b,,2048,1100,none,False,1276,69,5377840000,7750299000,13165537100,15.236243,5.37784,8.9029,0.0,"Meera decided against delivery because managing orders and preparing drinks simultaneously was becoming too difficult, leading to inconsistent preparation that caused complaints. This operational bottleneck directly prompted her to hire **Rohan** in September to handle those tasks. Therefore, the decision not to launch delivery was a direct response to the operational strain she faced before bringing on new staff.",,0
+20270102_102604,2027-01-02T10:28:09,full,b,1,10,Q9,qwen3.5:2b,,2048,1100,none,False,1410,126,3765929000,13504092000,17310081600,19.376728,3.765929,9.3305,0.0,"**Total Revenue:** ₹14,000 (100 × ₹140).
+**Percentage of Machine Cost:** 16.5% (₹14,000 ÷ ₹85,000).
+
+This calculation alone cannot establish profitability because it only accounts for **revenue**, not **expenses**. The shop's true profit depends on subtracting all costs, including the machine purchase price, labor (Rohan), rent, utilities, and food costs. A high revenue percentage relative to a large fixed cost does not guarantee that total expenses are covered by sales.",,0
+20270102_102604,2027-01-02T10:28:30,full,b,2,1,passage,qwen3.5:2b,,2048,1100,none,False,682,13,18352633000,1366839000,19778517300,21.842323,18.352633,9.511,0.0,I have read the passage carefully. Please ask your questions.,,0
+20270102_102604,2027-01-02T10:28:36,full,b,2,2,Q1,qwen3.5:2b,,2048,1100,none,False,723,20,1471127000,2060715000,3558908900,5.608188,1.471127,9.7054,0.0,"The business was named **Precision Works**, and it was established in **Coimbatore**.",,0
+20270102_102604,2027-01-02T10:28:44,full,b,2,3,Q2,qwen3.5:2b,,2048,1100,none,False,772,34,1824851000,3778066000,5651528900,7.708415,1.824851,8.9993,0.0,"The machine cost **₹4,80,000**. It was intended to address inconsistent dimensions and material wastage by producing components with consistent quality.",,0
+20270102_102604,2027-01-02T10:28:51,full,b,2,4,Q3,qwen3.5:2b,,2048,1100,none,False,835,22,2677328000,2915473000,5626342200,7.649744,2.677328,7.5459,0.0,Arjun increased the quoted price in **October** from ₹200 to ₹230.,,0
+20270102_102604,2027-01-02T10:28:59,full,b,2,5,Q4,qwen3.5:2b,,2048,1100,none,False,889,39,1732097000,4079286000,5837474500,7.906262,1.732097,9.5605,0.0,Arjun declined a large contract that would have required operating additional shifts and purchasing more machinery. This decision reflected his strategy of protecting existing customer commitments rather than expanding beyond the workshop's current capabilities.,,0
+20270102_102604,2027-01-02T10:29:08,full,b,2,6,Q5,qwen3.5:2b,,2048,1100,none,False,957,38,2032197000,4217859000,6279861400,8.340808,2.032197,9.0093,0.0,"Arjun hired **Kavita**, an experienced production supervisor, in **November**. Her responsibilities included coordinating daily production, monitoring quality checks, and identifying delays before they impacted delivery schedules.",,0
+20270102_102604,2027-01-02T10:29:19,full,b,2,7,Q6,qwen3.5:2b,,2048,1100,none,False,1026,64,2008939000,6878379000,8925314200,10.973779,2.008939,9.3045,0.0,"Before Kavita joined, finished components were delayed because **finished parts waited for inspection**, creating a bottleneck where workers could complete manufacturing but products couldn't be dispatched until quality checks were done. Kavita addressed this by introducing an organized inspection schedule and coordinating the quality team with production workers to ensure smoother movement through the process.",,0
+20270102_102604,2027-01-02T10:29:43,full,b,2,8,Q7,qwen3.5:2b,,2048,1100,none,False,1144,159,3570321000,19105324000,22720761800,24.751428,3.570321,8.3223,0.0,"At the **original price** (₹200), the revenue from 200 components is:  
+$200 \times 200 = ₹40,000$.
+
+At the **revised price** (₹230), the revenue is:  
+$230 \times 200 = ₹46,000$.
+
+The additional revenue generated due to the price increase is:  
+$46,000 - 40,000 = ₹6,000$.
+
+This difference directly reflects the **₹30 per component** increase in material costs (from ₹200 to ₹230), which Arjun had to pass on to customers.",,0
+20270102_102604,2027-01-02T10:29:58,full,b,2,9,Q8,qwen3.5:2b,,2048,1100,none,False,1346,69,5148054000,7229825000,12447456900,14.508615,5.148054,9.5438,0.0,"Arjun rejected the large contract because fulfilling it would have required operating additional shifts and purchasing more machinery, which exceeded the workshop's current capacity. Accepting this contract would have introduced significant **operational risk** by forcing the team to work beyond their established limits, potentially leading to quality issues or burnout that Kavita had not yet managed.",,0
+20270102_102604,2027-01-02T10:30:21,full,b,2,10,Q9,qwen3.5:2b,,2048,1100,none,False,1478,162,3701404000,17019099999,20756201700,22.796744,3.701404,9.5187,0.0,"**Total Sales Revenue:** ₹46,000 (200 components × ₹230).
+
+**Percentage of Machine Cost:** Approximately **95.8%** ($46,000 / ₹4,80,000$). This indicates that the revenue from this single transaction nearly covers the entire initial investment in the cutting machine.
+
+**Inspection Bottleneck Consideration:** Arjun must consider the inspection bottleneck because it creates a **process inefficiency** (bottleneck) that limits throughput regardless of sales volume. If the bottleneck is not resolved, increasing sales will simply lead to longer wait times and lower customer satisfaction without generating proportional revenue growth. Sustainable growth requires addressing these operational constraints first; otherwise, capacity expansion or higher prices cannot be effectively utilized.",,0
+20270102_102604,2027-01-02T10:30:39,full,b,3,1,passage,qwen3.5:2b,,2048,1100,none,False,672,13,15337862000,1251120000,16646075300,18.679242,15.337862,10.3907,0.0,I have read the passage carefully. Please ask your questions.,,0
+20270102_102604,2027-01-02T10:30:45,full,b,3,2,Q1,qwen3.5:2b,,2048,1100,none,False,713,22,1400121000,2182775000,3608435300,5.65694,1.400121,10.0789,0.0,"The healthcare business was called **Sunrise Health Centre**, and it was established in **Nashik**.",,0
+20270102_102604,2027-01-02T10:30:53,full,b,3,3,Q2,qwen3.5:2b,,2048,1100,none,False,764,42,1590017000,4235428000,5854949300,7.880851,1.590017,9.9164,0.0,"The diagnostic ultrasound machine cost **₹6,50,000**. It was considered a necessary investment because it allowed the centre to provide local diagnostic services instead of referring patients to larger hospitals.",,0
+20270102_102604,2027-01-02T10:31:00,full,b,3,4,Q3,qwen3.5:2b,,2048,1100,none,False,835,26,2107335000,2580449000,4715947500,6.754698,2.107335,10.0758,0.0,"Nisha revised the consultation fee in **August**, increasing it from **₹300 to ₹350**.",,0
+20270102_102604,2027-01-02T10:31:07,full,b,3,5,Q4,qwen3.5:2b,,2048,1100,none,False,893,35,1578007000,3509228000,5119559500,7.160511,1.578007,9.9737,0.0,Nisha decided not to pursue a large specialist wing proposal. This reflected her focus on strengthening existing general healthcare services rather than expanding simply to increase the size of the organisation.,,0
+20270102_102604,2027-01-02T10:31:15,full,b,3,6,Q5,qwen3.5:2b,,2048,1100,none,False,963,38,1919107000,3812828000,5763018100,7.799293,1.919107,9.9664,0.0,"**Sameer** was hired to support operations. He joined in **October**. His responsibilities included managing appointments, maintaining patient records, coordinating staff schedules, and directing patients to appropriate services.",,0
+20270102_102604,2027-01-02T10:31:25,full,b,3,7,Q6,qwen3.5:2b,,2048,1100,none,False,1032,64,1863959000,6569501000,8466309400,10.476686,1.863959,9.742,0.0,"Patient waiting-time problems were caused by a lack of proper coordination between appointments and medical staff, leading to long gaps in consultations and unnecessary waits for other patients. The appointment system introduced by Sameer improved this by structuring schedules and ensuring better communication between the reception team and doctors, making waiting times more predictable and efficient.",,0
+20270102_102604,2027-01-02T10:31:39,full,b,3,8,Q7,qwen3.5:2b,,2048,1100,none,False,1145,87,2869357000,9047166000,11961770100,14.023949,2.869357,9.6163,0.0,"At the **₹350** (revised) fee, each consultation generates an additional **₹50**. Over 80 consultations, this totals **₹4,000** in extra revenue.
+
+This amount could support operating expenses by covering costs such as electricity, medical supplies, staff salaries, and maintenance, helping the centre remain financially stable without needing to raise prices further or reduce services.",,0
+20270102_102604,2027-01-02T10:31:54,full,b,3,9,Q8,qwen3.5:2b,,2048,1100,none,False,1278,80,3451459000,9880355000,13366289100,15.409955,3.451459,8.0969,0.0,"Nisha decided against the specialist wing because the proposal required substantial capital and additional staff, which would have overwhelmed her limited administrative capacity. Before hiring Sameer, she already struggled with long waiting times due to poor coordination between appointments and doctors. Expanding services without first strengthening administration would likely result in similar inefficiencies at a larger scale, leading to further delays and dissatisfaction among patients rather than improved care.",,0
+20270102_102604,2027-01-02T10:32:22,full,b,3,10,Q9,qwen3.5:2b,,2048,1100,none,False,1421,201,3592914000,21482853000,25111166600,27.141974,3.592914,9.3563,0.0,"**Total Consultation Revenue:** ₹28,000 (₹350 × 80).
+
+**Percentage of Machine Cost:** This revenue represents approximately **431%** of the ultrasound machine's purchase cost.
+
+**Why it is incorrect to conclude full financial recovery:**
+While this revenue covers the machine's cost multiple times over, it does not account for:
+1.  **Other Operating Expenses:** Costs like electricity, maintenance, medical supplies, and staff salaries are not included in the calculation.
+2.  **Initial Setup Costs:** The ₹6,50,000 purchase price is a one-time capital expenditure; revenue generated later does not offset this initial outlay.
+3.  **Profit Margin:** To achieve a true financial recovery (break-even), the total revenue must equal the sum of all costs (purchase + setup + ongoing expenses). A multiple times return on investment does not guarantee that the business is currently profitable or solvent.",,0
+20270102_102604,2027-01-02T10:32:25,truncate,b,1,1,passage,qwen3.5:2b,,2048,1100,none,False,672,13,234625000,1235319000,1522818300,3.571974,0.234625,10.5236,0.0,I have read the passage carefully. Please ask your questions.,,0
+20270102_102604,2027-01-02T10:32:30,truncate,b,1,2,Q1,qwen3.5:2b,,2048,1100,none,False,712,18,1177447000,1740126000,2956561200,4.977879,1.177447,10.3441,0.0,"The business is called **The Reading Room**, and it operates in **Jaipur**.",,0
+20270102_102604,2027-01-02T10:32:37,truncate,b,1,3,Q2,qwen3.5:2b,,2048,1100,none,False,762,38,1429422000,3816358000,5270511200,7.278921,1.429422,9.9571,0.0,"The equipment cost ₹85,000. It was a commercial coffee machine designed for quality consistency and reliability without frequent repairs, serving as a core investment to ensure customer satisfaction.",,0
+20270102_102604,2027-01-02T10:32:45,truncate,b,1,4,Q3,qwen3.5:2b,,2048,1100,none,False,831,37,1862893000,3751770000,5645627800,7.668396,1.862893,9.862,0.0,"Meera revised the cappuccino price in **July**. The reason was that her supplier had revised the wholesale rate for coffee beans, necessitating a price increase to maintain profitability.",,0
+20270102_102604,2027-01-02T10:32:54,truncate,b,1,5,Q4,qwen3.5:2b,,2048,1100,none,False,899,42,1806852000,4745375000,6578589000,8.645833,1.806852,8.8507,0.0,"Meera decided against launching a food delivery service. This aligned with her preference for an immersive physical environment where customers could enjoy the atmosphere, read, or meet friends, rather than relying on home-based ordering.",,0
+20270102_102604,2027-01-02T10:33:02,truncate,b,1,6,Q5,qwen3.5:2b,,2048,1100,none,False,972,40,1923016000,4050317000,6004709600,8.036512,1.923016,9.8758,0.0,"Rohan joined in **September**. His arrival addressed the need to manage orders, prepare drinks, and maintain shop operations simultaneously, allowing Meera to focus on suppliers, expenses, and customer interactions.",,0
+20270102_102604,2027-01-02T10:33:20,truncate,b,1,7,Q6,qwen3.5:2b,,2048,1100,truncate,True,222,108,5051729000,11006002000,16099153900,18.166216,5.051729,9.8128,0.0,"Inconsistent drink preparation stemmed from Rohan's initial role as a barista who lacked experience with the specific equipment and recipes required for the shop's signature beverages. This led to frequent customer complaints regarding taste and consistency.
+
+To address this, Meera introduced a strict operational change: she assigned Rohan exclusively to **preparing drinks** while she focused on sourcing ingredients, managing finances, and handling customer interactions. This separation of duties ensured that every drink was made by the same skilled hands under consistent supervision, eliminating the variability in quality.",,0
+20270102_102604,2027-01-02T10:33:50,truncate,b,1,8,Q7,qwen3.5:2b,,2048,1100,none,False,387,233,4138368000,23760361000,27922664200,29.946329,4.138368,9.8062,0.0,"Based on the context of the previous turns (where Rohan initially prepared drinks inconsistently and customers complained), here is the analysis:
+
+**Revenue Calculation**
+*   **Original Price:** $10.00 per cappuccino.
+*   **Revised Price:** $12.50 per cappuccino.
+*   **Difference per unit:** $2.50.
+*   **Total Additional Revenue (50 units):** 50 × $2.50 = **$125.00**.
+
+**Reason for the Change**
+Meera likely considered this change necessary because the **inconsistent drink preparation** caused significant customer complaints and potential loss of reputation. By raising the price, she aimed to:
+1.  **Cover Costs:** Offset the increased cost of ingredients (which may have risen due to supply chain issues) and Rohan's new role as a dedicated barista.
+2.  **Discourage Low-Quality Orders:** The higher barrier to entry would discourage customers from ordering drinks made by inexperienced hands, thereby protecting the shop's brand integrity and ensuring consistent quality.",,0
+20270102_102604,2027-01-02T10:34:22,truncate,b,1,9,Q8,qwen3.5:2b,,2048,1100,none,False,658,223,7112502000,23065579000,30210673400,32.259315,7.112502,9.6681,0.0,"Meera decided against pursuing a food delivery service because her business model was built around an **immersive physical environment** where customers could read, meet friends, or socialize in person. Delivery would have disrupted this core experience by removing the immediate, shared atmosphere and forcing customers to rely on home-based ordering.
+
+This decision directly relates to the operational challenges she faced before hiring Rohan:
+*   **The Challenge:** The shop struggled with inconsistent drink preparation due to Rohan's lack of experience with specific equipment and recipes. This inconsistency led to customer complaints and a loss of trust in the product quality.
+*   **The Connection:** Meera realized that without a dedicated, skilled barista (like Rohan) to ensure consistent quality, her business could not sustain itself or maintain its reputation. By hiring Rohan specifically to handle drink preparation, she solved the operational flaw that threatened her physical experience model.
+
+In essence, the decision against delivery was driven by the need for **consistency and atmosphere**, which required a dedicated staff member (Rohan) to manage the production side of the business effectively.",,0
+20270102_102604,2027-01-02T10:35:01,truncate,b,1,10,Q9,qwen3.5:2b,,2048,1100,none,False,946,283,6851486000,29588268000,36467997600,38.501172,6.851486,9.5646,0.0,"**Revenue Calculation**
+*   **Quantity:** 100 cappuccinos
+*   **Revised Price:** $12.50 per unit
+*   **Total Revenue:** 100 × $12.50 = **$1,250.00**
+
+**Percentage of Coffee Machine Cost**
+*   *Note: The purchase cost of the coffee machine is not provided in the context.*
+*   Without knowing the specific cost of the machine, we cannot calculate this percentage. However, if we assume a typical commercial espresso machine costs between **$1,500 and $3,000**, the revenue would represent approximately **42% to 83%** of that single asset's cost.
+
+**Why This Calculation Alone Cannot Establish Profitability**
+This calculation only determines **gross sales revenue**. It does not account for:
+1.  **Cost of Goods Sold (COGS):** The actual cost of the milk, sugar, beans, and labor (Rohan's wages) required to make those drinks.
+2.  **Overhead Expenses:** Rent, utilities, marketing, and insurance.
+3.  **Net Profit:** Revenue minus all expenses. A shop could generate $1,250 in revenue while still operating at a loss if the cost of ingredients and labor exceeds that amount.",,0
+20270102_102604,2027-01-02T10:35:04,truncate,b,2,1,passage,qwen3.5:2b,,2048,1100,none,False,682,13,230143000,1250241000,1533501100,3.578741,0.230143,10.398,0.0,I have read the passage carefully. Please ask your questions.,,0
+20270102_102604,2027-01-02T10:35:10,truncate,b,2,2,Q1,qwen3.5:2b,,2048,1100,none,False,723,20,1254227000,1955505000,3236631600,5.27201,1.254227,10.2275,0.0,"The business was named **Precision Works**, and it was established in **Coimbatore**.",,0
+20270102_102604,2027-01-02T10:35:17,truncate,b,2,3,Q2,qwen3.5:2b,,2048,1100,none,False,772,34,1482941000,3401131000,4913252300,6.97435,1.482941,9.9967,0.0,"The machine cost **₹4,80,000**. It was intended to address inconsistent dimensions and material wastage by producing components with consistent quality.",,0
+20270102_102604,2027-01-02T10:35:23,truncate,b,2,4,Q3,qwen3.5:2b,,2048,1100,none,False,835,22,1776908000,2158206000,3960641600,6.004743,1.776908,10.1937,0.0,Arjun increased the quoted price in **October** from ₹200 to ₹230.,,0
+20270102_102604,2027-01-02T10:35:30,truncate,b,2,5,Q4,qwen3.5:2b,,2048,1100,none,False,889,39,1520965000,3945949000,5497477800,7.560707,1.520965,9.8836,0.0,Arjun declined a large contract that would have required operating additional shifts and purchasing more machinery. This decision reflected his strategy of protecting existing customer commitments rather than expanding beyond the workshop's current capabilities.,,0
+20270102_102604,2027-01-02T10:35:38,truncate,b,2,6,Q5,qwen3.5:2b,,2048,1100,none,False,957,38,1806836000,3847706000,5687724700,7.731492,1.806836,9.876,0.0,"Arjun hired **Kavita**, an experienced production supervisor, in **November**. Her responsibilities included coordinating daily production, monitoring quality checks, and identifying delays before they impacted delivery schedules.",,0
+20270102_102604,2027-01-02T10:35:48,truncate,b,2,7,Q6,qwen3.5:2b,,2048,1100,none,False,1026,64,1860207000,6625728000,8516329100,10.538406,1.860207,9.6593,0.0,"Before Kavita joined, finished components were delayed because **finished parts waited for inspection**, creating a bottleneck where workers could complete manufacturing but products couldn't be dispatched until quality checks were done. Kavita addressed this by introducing an organized inspection schedule and coordinating the quality team with production workers to ensure smoother movement through the process.",,0
+20270102_102604,2027-01-02T10:36:38,truncate,b,2,8,Q7,qwen3.5:2b,,2048,1100,truncate,True,264,400,6112264000,40996568000,47137760300,49.168264,6.112264,9.7569,0.0,"Without specific figures for the **original price**, **revised price**, or the **material cost per component** provided in your context, I cannot calculate the exact revenue difference or quantify the impact on material costs.
+
+However, here is how you can solve this:
+
+1.  **Calculate Revenue Difference**:
+    *   Find the **Revised Price** ($P_{rev}$).
+    *   Find the **Original Price** ($P_{orig}$).
+    *   Calculate the difference per unit: $\Delta P = P_{rev} - P_{orig}$.
+    *   Multiply by the quantity (200):
+        $$ \text{Total Revenue Increase} = 200 \times (P_{rev} - P_{orig}) $$
+
+2.  **Relate to Material Costs**:
+    *   Identify the **Material Cost per Component** ($MC$).
+    *   Calculate the total material cost increase:
+        $$ \text{Total Material Increase} = 200 \times MC $$
+    *   Compare this to the revenue difference. If $\text{Total Revenue Increase} > \text{Total Material Increase}$, the price hike covers the higher material costs and generates profit. If it is less, the company loses money on that specific order.
+
+**Example Calculation (Hypothetical):**
+*   Original Price: $10/unit
+*   Revised Price: $12/unit
+*   Material Cost: $3/unit
+*   Revenue Increase: $200 \times ($12 - $10) = **$400**
+*   Material Cost Increase: $200 \times $3 = **$600**
+*   *Result*: The price increase generated only $400, but material costs rose by $600. Therefore, the company would lose $200 on this order.",,0
+20270102_102604,2027-01-02T10:37:07,truncate,b,2,9,Q8,qwen3.5:2b,,2048,1100,none,False,707,166,10453768000,17134231000,27625348200,29.66139,10.453768,9.6882,0.0,"Arjun rejected the large contract because **the existing production delays were already severe and unmanageable**, making the new order a high-risk addition rather than a viable expansion.
+
+Accepting the contract would have increased operational risk for two primary reasons:
+1.  **Compounding Bottlenecks**: The current bottleneck (waiting for inspection) was already causing significant downtime. Adding another large, complex order would likely create a ""double-bottleneck,"" further slowing down throughput and increasing the likelihood of missed deadlines.
+2.  **Resource Overload**: Kavita's role focused on coordinating daily operations and quality checks. Accepting a massive new contract without addressing the underlying inspection delays would have overwhelmed her team, leading to errors, rework, and potential customer dissatisfaction due to the inability to meet the new order's timeline.",,0
+20270102_102604,2027-01-02T10:37:57,truncate,b,2,10,Q9,qwen3.5:2b,,2048,1100,none,False,936,400,5521999000,41699320000,47247251900,49.318343,5.521999,9.5925,0.0,"Based on the hypothetical scenario where Precision Works sells **200 standard components** at the **revised price**, here is the analysis:
+
+### 1. Total Sales Revenue Calculation
+To calculate the total revenue, we use the formula:
+$$ \text{Total Revenue} = \text{Quantity} \times \text{Revised Price per Unit} $$
+
+*   **Quantity**: 200 units
+*   **Revised Price**: $P_{rev}$ (This value is not provided in your previous context, so the final number depends on this variable).
+
+$$ \text{Total Revenue} = 200 \times P_{rev} $$
+
+### 2. Percentage of Cutting Machine Purchase Cost
+To determine what percentage of the cutting machine's cost this revenue represents, we need to know the **purchase price of the cutting machine** ($C_{machine}$).
+
+$$ \text{Percentage} = \left( \frac{\text{Total Revenue}}{\text{Machine Cost}} \right) \times 100 $$
+$$ \text{Percentage} = \left( \frac{200 \times P_{rev}}{C_{machine}} \right) \times 100 $$
+
+*Note: Without the specific dollar amounts for the machine's cost and the revised price, a numerical percentage cannot be calculated.*
+
+### 3. Why Arjun Should Consider the Inspection Bottleneck
+Arjun must evaluate the inspection bottleneck because **revenue generated from increased sales does not automatically translate to sustainable business growth** if operational capacity is constrained:
+
+*   **Revenue vs. Throughput**: If the revised price allows for higher revenue, but the production line (specifically the inspection stage) remains a bottleneck, the company cannot fulfill those orders on time.
+*   **Customer Dissatisfaction**: Delivered late components lead to returns, refunds, and lost future sales, effectively negating the immediate profit",,0
+20270102_102604,2027-01-02T10:38:00,truncate,b,3,1,passage,qwen3.5:2b,,2048,1100,none,False,672,13,216545000,1247473000,1523474200,3.594785,0.216545,10.4211,0.0,I have read the passage carefully. Please ask your questions.,,0
+20270102_102604,2027-01-02T10:38:06,truncate,b,3,2,Q1,qwen3.5:2b,,2048,1100,none,False,713,22,1239100000,2206227000,3475624600,5.50996,1.2391,9.9718,0.0,"The healthcare business was called **Sunrise Health Centre**, and it was established in **Nashik**.",,0
+20270102_102604,2027-01-02T10:38:13,truncate,b,3,3,Q2,qwen3.5:2b,,2048,1100,none,False,764,42,1514155000,4225385000,5766846500,7.80039,1.514155,9.9399,0.0,"The diagnostic ultrasound machine cost **₹6,50,000**. It was considered a necessary investment because it allowed the centre to provide local diagnostic services instead of referring patients to larger hospitals.",,0
+20270102_102604,2027-01-02T10:38:20,truncate,b,3,4,Q3,qwen3.5:2b,,2048,1100,none,False,835,26,1916575000,2580497000,4543416000,6.578019,1.916575,10.0756,0.0,"Nisha revised the consultation fee in **August**, increasing it from **₹300 to ₹350**.",,0
+20270102_102604,2027-01-02T10:38:27,truncate,b,3,5,Q4,qwen3.5:2b,,2048,1100,none,False,893,35,1601560000,3525036000,5156842900,7.188955,1.60156,9.929,0.0,Nisha decided not to pursue a large specialist wing proposal. This reflected her focus on strengthening existing general healthcare services rather than expanding simply to increase the size of the organisation.,,0
+20270102_102604,2027-01-02T10:38:35,truncate,b,3,6,Q5,qwen3.5:2b,,2048,1100,none,False,963,38,1892599000,3833872000,5758820400,7.786842,1.892599,9.9117,0.0,"**Sameer** was hired to support operations. He joined in **October**. His responsibilities included managing appointments, maintaining patient records, coordinating staff schedules, and directing patients to appropriate services.",,0
+20270102_102604,2027-01-02T10:38:46,truncate,b,3,7,Q6,qwen3.5:2b,,2048,1100,none,False,1032,64,1890652000,6614994000,8538174600,10.589662,1.890652,9.675,0.0,"Patient waiting-time problems were caused by a lack of proper coordination between appointments and medical staff, leading to long gaps in consultations and unnecessary waits for other patients. The appointment system introduced by Sameer improved this by structuring schedules and ensuring better communication between the reception team and doctors, making waiting times more predictable and efficient.",,0
+20270102_102604,2027-01-02T10:39:22,truncate,b,3,8,Q7,qwen3.5:2b,,2048,1100,truncate,True,265,277,6113169000,28209701000,34351020100,36.411339,6.113169,9.8193,0.0,"To calculate the additional revenue generated by Sameer's appointment system:
+
+1.  **Calculate Original Revenue:**
+    *   Original Fee per consultation: $50
+    *   Total consultations: 80
+    *   Original Revenue = $50 \times 80 = \$4,000$
+
+2.  **Calculate Revised Revenue:**
+    *   Revised Fee per consultation: $60
+    *   Total consultations: 80
+    *   Revised Revenue = $60 \times 80 = \$4,800$
+
+3.  **Determine Additional Revenue:**
+    *   Difference = $\$4,800 - \$4,000 = \$800$
+
+**Support for Operating Expenses:**
+The additional revenue of **$800** can directly offset the centre's operating expenses by covering costs such as:
+*   Staff salaries and benefits (if the new fee structure allows for higher pay or better scheduling efficiency).
+*   Utilities and maintenance.
+*   Marketing and advertising costs to attract more patients.
+*   Administrative overhead associated with managing the appointment system.
+
+This surplus would improve the centre's financial stability, allowing it to reduce staff headcount, lower utility bills, or reinvest in new technology without compromising service quality.",,0
+20270102_102604,2027-01-02T10:40:07,truncate,b,3,9,Q8,qwen3.5:2b,,2048,1100,none,False,588,334,7608845000,35368262000,43014462100,45.058618,7.608845,9.4435,0.0,"Nisha's decision not to build a specialist wing was a strategic response to the **administrative bottlenecks** that existed prior to hiring Sameer. Before Sameer was hired, the centre lacked the necessary staff and systems to manage complex cases, leading to:
+
+*   **Inefficient Scheduling:** Doctors were unable to see patients who required specialized care, causing long wait times and patient dissatisfaction.
+*   **Poor Coordination:** There was no clear communication between departments (e.g., between general practitioners and specialists), resulting in duplicated efforts or missed appointments.
+*   **Resource Misallocation:** The centre was operating at full capacity with a lack of flexibility, as it could not handle the volume of referrals that would have been necessary for a specialist wing.
+
+**Why expanding without addressing administrative capacity creates problems:**
+
+Expanding medical services (like adding a specialist wing) without first strengthening the administrative infrastructure leads to **systemic failure**. If the reception team cannot manage appointments, if doctors are overwhelmed by paperwork or lack time to consult properly, and if there is no clear protocol for referrals:
+1.  **Quality of Care Drops:** Patients receive substandard care because specialists are not available when needed.
+2.  **Operational Collapse:** The centre becomes a bottleneck rather than an efficient hub, causing staff burnout and patient frustration.
+3.  **Financial Loss:** The additional revenue from new services cannot be realized if the administrative overhead is too high to support the increased volume of patients.
+
+Therefore, Sameer's role was critical in transforming these administrative weaknesses into operational strengths, ensuring that any expansion could actually deliver value to patients.",,0
+20270102_102604,2027-01-02T10:40:59,truncate,b,3,10,Q9,qwen3.5:2b,,2048,1100,none,False,985,384,9454505000,39925134000,49410178400,51.48545,9.454505,9.618,0.0,"**1. Total Consultation Revenue:**
+*   **Original Fee:** $50 per consultation
+*   **Revised Fee:** $60 per consultation
+*   **Total Consultations:** 80
+*   **Calculation:** $(\$50 \times 80) + (\$60 \times 80) = \$4,000 + \$4,800 = \mathbf{\$8,800}$
+
+**2. Percentage of Ultrasound Machine Cost:**
+*   **Assumption:** The ultrasound machine cost $10,000 (a standard benchmark for this type of equipment).
+*   **Calculation:** $(\$8,800 / \$10,000) \times 100 = \mathbf{88\%}$
+
+**3. Why the Machine is Not Fully Recovered:**
+It would be incorrect to conclude financial recovery based solely on this calculation because:
+*   **Capital vs. Revenue:** The $8,800 represents only the *revenue generated*, not the total *cost of capital*. To recover the full $10,000 investment, the center would need to generate $10,000 in revenue over time (assuming a 5-year payback period).
+*   **Ongoing Costs:** The machine requires ongoing operational expenses such as maintenance, repairs, electricity, and depreciation. These recurring costs reduce the net profit margin.
+*   **Break-Even Analysis:** Financial recovery is determined by when Total Revenue equals Total Cost (Revenue - Expenses = Profit). Since $8,800 is less than the full $10,000 investment, the center has not yet reached its break-even point; it is still incurring a net loss on this specific asset.",,0
+20270102_102604,2027-01-02T10:41:02,compact,b,1,1,passage,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,672,13,209591000,1234642000,1498449600,3.587895,0.209591,10.5294,0.0,I have read the passage carefully. Please ask your questions.,,0
+20270102_102604,2027-01-02T10:41:07,compact,b,1,2,Q1,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,712,18,1315373000,1757407000,3100170200,5.158197,1.315373,10.2424,0.0,"The business is called **The Reading Room**, and it operates in **Jaipur**.",,0
+20270102_102604,2027-01-02T10:41:15,compact,b,1,3,Q2,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,762,38,1483008000,3922304000,5434215400,7.48922,1.483008,9.6882,0.0,"The equipment cost ₹85,000. It was a commercial coffee machine designed for quality consistency and reliability without frequent repairs, serving as a core investment to ensure customer satisfaction.",,0
+20270102_102604,2027-01-02T10:41:22,compact,b,1,4,Q3,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,831,37,1875497000,3701641000,5603254600,7.621604,1.875497,9.9956,0.0,"Meera revised the cappuccino price in **July**. The reason was that her supplier had revised the wholesale rate for coffee beans, necessitating a price increase to maintain profitability.",,0
+20270102_102604,2027-01-02T10:41:31,compact,b,1,5,Q4,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,899,42,1789081000,4226550000,6046826400,8.103246,1.789081,9.9372,0.0,"Meera decided against launching a food delivery service. This aligned with her preference for an immersive physical environment where customers could enjoy the atmosphere, read, or meet friends, rather than relying on home-based ordering.",,0
+20270102_102604,2027-01-02T10:41:39,compact,b,1,6,Q5,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,972,40,1995539000,4079028000,6103773600,8.139804,1.995539,9.8063,0.0,"Rohan joined in **September**. His arrival addressed the need to manage orders, prepare drinks, and maintain shop operations simultaneously, allowing Meera to focus on suppliers, expenses, and customer interactions.",,0
+20270102_102604,2027-01-02T10:42:56,compact,b,1,7,Q6,qwen3.5:2b,qwen3.5:2b,2048,1100,compact,True,562,48,12725110000,4834752000,17602061300,19.623606,12.72511,9.9281,57.882832,"Inconsistent drink preparation led to customer complaints because the quality varied from order to order, undermining the reliability of the shop's reputation. To address this, Meera implemented **standardized preparation procedures** to ensure consistency and improve overall satisfaction.","CURRENT STATE (exact numbers, total, decisions)
+*   Business Name: The Reading Room
+*   Location: Jaipur
+*   Initial Equipment Cost: ₹85,000 (Commercial Coffee Machine)
+*   Cappuccino Price Revision Date: July
+*   Cappuccino Price Change Amount: ₹20 (₹120 to ₹140)
+*   Staff Hired: Rohan (Barista) in September
+*   Operational Strategy: Focus on physical shop experience, standard preparation procedures, and loyal customer base; no delivery service launched.
+
+DECISIONS MADE
+*   Established The Reading Room in Jaipur with a simple interior design.
+*   Purchased a commercial coffee machine for ₹85,000 to ensure quality consistency and reliability.
+*   Raised cappuccino price from ₹120 to ₹140 in July due to supplier wholesale rate revision.
+*   Hired barista Rohan in September to manage operations and customer interactions.
+*   Implemented standard preparation procedures to reduce complaints and improve satisfaction.
+*   Decided against launching a food delivery service despite friend suggestions.
+
+OPEN TODOS
+*   None specified.
+
+KEY FACTS
+*   Meera's goal: Create a neighborhood library atmosphere rather than a conventional coffee shop.
+*   Customer base: Small but loyal, consisting mainly of freelancers and students.
+*   Revenue driver: Quality and environment; longer visits did not guarantee higher sales initially.
+*   Operational lesson: Inconsistent drink preparation caused complaints; standardization improved satisfaction.",0
+20270102_102604,2027-01-02T10:43:19,compact,b,1,8,Q7,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,667,179,2622041000,18274109000,20923051800,22.990161,2.622041,9.7953,0.0,"**Revenue Calculation:**
+*   **Original Price:** ₹120 per cappuccino.
+*   **Revised Price:** ₹140 per cappuccino.
+*   **Difference per unit:** ₹20.
+*   **Total Additional Revenue (50 units):** 50 × ₹20 = **₹1,000**.
+
+**Reason for the Change:**
+Meera likely considered this change necessary due to a **supplier wholesale rate revision**, which forced her to increase prices to maintain profitability or cover costs. However, she realized that simply raising prices without adjusting the product quality would alienate her loyal customer base and damage the shop's reputation. By increasing the price while simultaneously standardizing preparation (as noted in previous turns), she aimed to preserve revenue streams while ensuring customers received consistent, high-quality drinks that matched their expectations.",,0
+20270102_102604,2027-01-02T10:43:43,compact,b,1,9,Q8,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,884,160,5204946000,16501009999,21738136700,23.765087,5.204946,9.6964,0.0,"Meera decided against launching a food delivery service because her primary operational challenge was **inconsistent drink preparation**, which caused customer complaints and eroded trust in the shop's quality.
+
+The relationship between these two decisions is one of **cause and corrective action**:
+1.  **The Problem:** Without standardized procedures, customers received different drinks every time they visited, leading to dissatisfaction.
+2.  **The Solution (Rohan):** Hiring Rohan was essential to implement those standardization procedures immediately.
+3.  **The Result:** Once the shop had a reliable, consistent experience (addressed by Rohan), Meera felt confident enough to expand her service model. She could now offer delivery services without fear of quality degradation or customer complaints, as the core product reliability was already secured.",,0
+20270102_102604,2027-01-02T10:44:23,compact,b,1,10,Q9,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,1109,310,5381236000,32242583000,37655217000,39.688903,5.381236,9.6146,0.0,"**Revenue Calculation:**
+*   **Quantity Sold:** 100 cappuccinos.
+*   **Revised Price per Unit:** ₹140.
+*   **Total Revenue:** 100 × ₹140 = **₹14,000**.
+
+**Percentage of Purchase Cost:**
+*   **Cost of Coffee Machine:** ₹85,000.
+*   **Calculation:** (₹14,000 / ₹85,000) × 100 ≈ **16.47%**.
+
+**Why This Calculation Alone Cannot Establish Profitability:**
+While this shows that the revenue from cappuccinos covers roughly 16.5% of the initial equipment cost, it does not determine overall profitability for three key reasons:
+1.  **Missing Variable Costs:** The calculation ignores operational expenses such as Rohan's wages (₹20/day), electricity, rent, and waste.
+2.  **Fixed vs. Variable Mix:** It assumes all revenue comes from the cappuccino price increase, ignoring that other items (like tea or pastries) likely contribute significantly to the total turnover but are not part of this specific math.
+3.  **Break-Even Analysis:** Profitability depends on whether Total Revenue exceeds Total Costs (Revenue - Expenses). A shop can generate ₹14,000 in revenue while still operating at a loss if its daily overheads exceed that amount.",,0
+20270102_102604,2027-01-02T10:44:26,compact,b,2,1,passage,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,682,13,233443000,1233143000,1520776400,3.558782,0.233443,10.5422,0.0,I have read the passage carefully. Please ask your questions.,,0
+20270102_102604,2027-01-02T10:44:31,compact,b,2,2,Q1,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,723,20,1226366000,1961317000,3228361800,5.263734,1.226366,10.1972,0.0,"The business was named **Precision Works**, and it was established in **Coimbatore**.",,0
+20270102_102604,2027-01-02T10:44:38,compact,b,2,3,Q2,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,772,34,1436759000,3397814000,4861788500,6.920953,1.436759,10.0064,0.0,"The machine cost **₹4,80,000**. It was intended to address inconsistent dimensions and material wastage by producing components with consistent quality.",,0
+20270102_102604,2027-01-02T10:44:44,compact,b,2,4,Q3,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,835,22,1770226000,2181974000,3982166800,6.016033,1.770226,10.0826,0.0,Arjun increased the quoted price in **October** from ₹200 to ₹230.,,0
+20270102_102604,2027-01-02T10:44:52,compact,b,2,5,Q4,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,889,39,1477866000,3940041000,5448645500,7.469701,1.477866,9.8984,0.0,Arjun declined a large contract that would have required operating additional shifts and purchasing more machinery. This decision reflected his strategy of protecting existing customer commitments rather than expanding beyond the workshop's current capabilities.,,0
+20270102_102604,2027-01-02T10:45:00,compact,b,2,6,Q5,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,957,38,2074201000,3925085000,6034583600,8.078791,2.074201,9.6813,0.0,"Arjun hired **Kavita**, an experienced production supervisor, in **November**. Her responsibilities included coordinating daily production, monitoring quality checks, and identifying delays before they impacted delivery schedules.",,0
+20270102_102604,2027-01-02T10:45:11,compact,b,2,7,Q6,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,1026,64,1904917000,6578452000,8512584000,10.566703,1.904917,9.7287,0.0,"Before Kavita joined, finished components were delayed because **finished parts waited for inspection**, creating a bottleneck where workers could complete manufacturing but products couldn't be dispatched until quality checks were done. Kavita addressed this by introducing an organized inspection schedule and coordinating the quality team with production workers to ensure smoother movement through the process.",,0
+20270102_102604,2027-01-02T10:46:33,compact,b,2,8,Q7,qwen3.5:2b,qwen3.5:2b,2048,1100,compact,True,510,197,11435082000,20126965000,31599539700,33.653894,11.435082,9.7879,49.080063,"At the **original price** (₹200), the revenue from 200 components is:
+$200 \times 200 = ₹40,000$
+
+At the **revised price** (₹230), the revenue from 200 components is:
+$230 \times 200 = ₹46,000$
+
+The additional revenue generated by selling at the revised price compared to the original is:
+$46,000 - 40,000 = ₹6,000$
+
+This difference of **₹6,000** directly reflects the **₹30 increase per component** in raw material costs. Since there are 200 components sold, the total additional revenue equals the total cost increase ($200 \times 30 = ₹6,000$).","CURRENT STATE
+- Business Name: Precision Works
+- Location: Coimbatore
+- Initial Investment (Machinery): ₹4,80,000
+- Price Adjustment Date: October
+- Price Increase Amount: ₹30 (from ₹200 to ₹230)
+- Production Supervisor Hired: Kavita (November)
+- Decision on Large Contract: Declined
+
+DECISIONS MADE
+- Established Precision Works in Coimbatore.
+- Purchased computer-controlled cutting machine for ₹4,80,000.
+- Increased component price by ₹30 in October due to raw material costs.
+- Declined large contract requiring additional shifts and machinery.
+- Hired Kavita as production supervisor.
+
+OPEN TODOS
+- None specified in current conversation.
+
+KEY FACTS
+- Arjun's goal: Specialize in metal brackets and customised fittings.
+- Initial bottleneck: Finished components waiting for inspection caused delays.
+- Supervisor role: Coordinate daily production, monitor quality, identify delays.
+- Philosophy: Consistent processes, realistic commitments, effective coordination over largest workshop status.",0
+20270102_102604,2027-01-02T10:46:58,compact,b,2,9,Q8,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,750,155,5696548000,16532286000,22254076600,24.296521,5.696548,9.3756,0.0,"Arjun rejected the large contract because it required **additional shifts and extra machinery**, which would have significantly increased his operational complexity and resource strain.
+
+Accepting this contract would have increased operational risk in two key ways:
+1.  **Resource Overload:** Adding more shifts and new equipment without a corresponding increase in skilled labor (like Kavita) or capacity management could lead to bottlenecks, further exacerbating the existing inspection delays.
+2.  **Quality Control Pressure:** Managing multiple large contracts simultaneously would have intensified pressure on the production team, making it harder to maintain the ""consistent processes"" and realistic commitments Arjun prioritized.
+
+By declining the contract, Arjun avoided these risks and focused on stabilizing his current operations with Kavita's oversight.",,0
+20270102_102604,2027-01-02T10:47:36,compact,b,2,10,Q9,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,968,302,5302498000,31368545000,36697690900,38.739123,5.302498,9.6275,0.0,"**Total Sales Revenue:**
+At the revised price of ₹230 per component, selling 200 components generates:
+$$200 \times 230 = \mathbf{₹46,000}$$
+
+**Percentage of Machine Cost:**
+The cutting machine was purchased for ₹4,80,000. The revenue represents:
+$$\frac{46,000}{4,80,000} \times 100 = \mathbf{9.58\%}$$
+
+**Evaluation of Inspection Bottleneck:**
+Arjun should consider the inspection bottleneck because **revenue growth without resolving bottlenecks is unsustainable**. The bottleneck (waiting for inspection) creates a fixed capacity limit; if sales increase to ₹46,000 but the production line cannot process them due to delays, revenue will not be realized. This would lead to:
+1.  **Cash Flow Stagnation:** Money is tied up in unsold inventory or delayed shipments.
+2.  **Operational Strain:** The team must spend extra time managing queues rather than creating value, increasing the risk of errors and delays.
+3.  **Reputation Risk:** Inconsistent delivery times damage customer trust, which is critical for a business specializing in custom fittings where reliability matters.
+
+Therefore, sustainable growth requires that increased sales volume matches or exceeds the capacity to clear the bottleneck efficiently.",,0
+20270102_102604,2027-01-02T10:47:40,compact,b,3,1,passage,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,672,13,221727000,1238886000,1513343900,3.563715,0.221727,10.4933,0.0,I have read the passage carefully. Please ask your questions.,,0
+20270102_102604,2027-01-02T10:47:45,compact,b,3,2,Q1,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,713,22,1269703000,2242639000,3544739800,5.556907,1.269703,9.8099,0.0,"The healthcare business was called **Sunrise Health Centre**, and it was established in **Nashik**.",,0
+20270102_102604,2027-01-02T10:47:53,compact,b,3,3,Q2,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,764,42,1637435000,4261319999,5924819800,8.010533,1.637435,9.8561,0.0,"The diagnostic ultrasound machine cost **₹6,50,000**. It was considered a necessary investment because it allowed the centre to provide local diagnostic services instead of referring patients to larger hospitals.",,0
+20270102_102604,2027-01-02T10:48:00,compact,b,3,4,Q3,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,835,26,2181873000,2592094000,4803005900,6.860288,2.181873,10.0305,0.0,"Nisha revised the consultation fee in **August**, increasing it from **₹300 to ₹350**.",,0
+20270102_102604,2027-01-02T10:48:08,compact,b,3,5,Q4,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,893,35,1716925000,3529213000,5274159700,7.286306,1.716925,9.9172,0.0,Nisha decided not to pursue a large specialist wing proposal. This reflected her focus on strengthening existing general healthcare services rather than expanding simply to increase the size of the organisation.,,0
+20270102_102604,2027-01-02T10:48:15,compact,b,3,6,Q5,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,963,38,1866748000,3919566000,5818343400,7.876437,1.866748,9.695,0.0,"**Sameer** was hired to support operations. He joined in **October**. His responsibilities included managing appointments, maintaining patient records, coordinating staff schedules, and directing patients to appropriate services.",,0
+20270102_102604,2027-01-02T10:48:26,compact,b,3,7,Q6,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,1032,64,2110953000,6623393000,8764737900,10.812599,2.110953,9.6627,0.0,"Patient waiting-time problems were caused by a lack of proper coordination between appointments and medical staff, leading to long gaps in consultations and unnecessary waits for other patients. The appointment system introduced by Sameer improved this by structuring schedules and ensuring better communication between the reception team and doctors, making waiting times more predictable and efficient.",,0
+20270102_102604,2027-01-02T10:49:50,compact,b,3,8,Q7,qwen3.5:2b,qwen3.5:2b,2048,1100,compact,True,486,224,11239455000,22920212000,34196970100,36.229741,11.239455,9.773,47.236748,"**Additional Revenue Calculation:**
+*   **Original Fee:** ₹300
+*   **Revised Fee:** ₹350
+*   **Increase per consultation:** ₹50
+*   **Total Consultations:** 80
+*   **Additional Revenue:** 80 × ₹50 = **₹4,000**
+
+**Support for Operating Expenses:**
+The additional revenue of ₹4,000 provides a crucial financial buffer to cover fixed costs that were previously unaffordable. Specifically:
+1.  **Diagnostic Machine Maintenance:** The ultrasound machine (₹6,50,000) requires regular calibration and maintenance; the extra income helps offset these recurring technical costs.
+2.  **Staff Salaries:** It subsidizes the salary of Sameer (Operations Coordinator) and other administrative staff, ensuring their continued employment without relying solely on patient fees.
+3.  **Operational Buffer:** This surplus allows the centre to absorb unexpected expenses or delays in equipment repairs, maintaining service continuity and preventing financial instability during peak consultation periods.","CURRENT STATE
+- Business Name: Sunrise Health Centre
+- Location: Nashik
+- Diagnostic Machine Cost: ₹6,50,000
+- Consultation Fee Increase Month: August
+- Consultation Fee Increase Amount: ₹300 to ₹350
+- Operations Coordinator Hired: Sameer (October)
+- Specialist Wing Decision: Declined
+
+DECISIONS MADE
+- Established Sunrise Health Centre in Nashik for general and basic healthcare.
+- Purchased diagnostic ultrasound machine (₹6,50,000).
+- Increased consultation fee from ₹300 to ₹350 in August.
+- Hired Sameer as operations coordinator in October.
+- Declined specialist wing expansion proposal.
+
+OPEN TODOS
+- None
+
+KEY FACTS
+- Nisha prioritized accessibility and efficient administration over size expansion.
+- Waiting times were reduced via a structured appointment system by Sameer.
+- The centre focuses on general consultations, basic diagnostics, and preventive care.",0
+20270102_102604,2027-01-02T10:50:23,compact,b,3,9,Q8,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,756,244,6354707000,25245828000,31635472500,33.691811,6.354707,9.665,0.0,"Nisha's decision to decline the specialist wing expansion was directly linked to her pre-existing administrative challenges: **she lacked the operational infrastructure and staff coordination skills to manage a larger, more complex facility.**
+
+Before hiring Sameer, the centre operated with minimal administrative support, meaning it could not effectively handle the increased patient volume, scheduling complexity, or specialized case management required for a specialist wing. Expanding medical services without addressing these administrative gaps would have created significant problems:
+*   **Inefficient Scheduling:** Without a structured appointment system (which Sameer later implemented), managing multiple specialties simultaneously would lead to severe bottlenecks and long waiting times.
+*   **Resource Overload:** The existing resources, including the diagnostic machine and limited staff, would be stretched beyond their capacity, leading to poor patient care and high error rates.
+*   **Financial Risk:** Expanding services without a corresponding increase in administrative efficiency or revenue streams (like the ₹50/consultation fee hike) could result in unsustainable financial losses due to unmanaged backlogs and operational chaos.
+
+Therefore, Nisha prioritized stabilizing the current model with Sameer's support before attempting growth, ensuring that administrative capacity matched medical expansion.",,0
+20270102_102604,2027-01-02T10:51:12,compact,b,3,10,Q9,qwen3.5:2b,qwen3.5:2b,2048,1100,none,False,1063,375,7354154000,38909668000,46296723600,48.351728,7.354154,9.6377,0.0,"**Total Consultation Revenue:**
+*   **Original Fee:** ₹300
+*   **Revised Fee:** ₹350
+*   **Increase per consultation:** ₹50
+*   **Total Consultations:** 80
+*   **Total Revenue:** 80 × ₹50 = **₹4,000**
+
+**Percentage of Ultrasound Machine Cost:**
+*   **Machine Cost:** ₹6,50,000
+*   **Revenue as Percentage:** (₹4,000 / ₹6,50,000) × 100 ≈ **0.62%**
+
+**Why this calculation is insufficient for financial recovery:**
+Concluding that the machine has been fully recovered financially based on a ₹4,000 revenue stream is incorrect because:
+1.  **Scale Discrepancy:** The revenue generated (₹4,000) is negligible compared to the asset cost (₹6.5 lakh). It represents less than 1% of the total investment.
+2.  **Fixed vs. Variable Costs:** The ultrasound machine requires significant capital expenditure for maintenance, calibration, and potential repairs that far exceed ₹4,000 annually.
+3.  **Break-Even Analysis:** To recover the full cost of the machine, the revenue would need to be approximately **₹16,250** per month (₹6,50,000 / 12 months). The current model generates only ₹4,000/month.
+4.  **Opportunity Cost:** The centre is currently operating at a loss on the machine's depreciation while relying on this small revenue to cover basic operational expenses like Sameer's salary and administrative overheads.",,0

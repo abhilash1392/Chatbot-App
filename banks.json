@@ -1,0 +1,27 @@
+{
+  "bank_a": [
+    {
+      "set_id": 1,
+      "turns": [
+        "We are tracking a total. Start at 10. Remember this total.",
+        "Add 15 to the total.",
+        "Multiply the total by 2.",
+        "Subtract 4 from the total.",
+        "What is the total now? Reply with only the number, no explanation."
+      ],
+      "expected_final": 46
+    }
+  ],
+  "bank_b": [
+    {
+      "passage_id": 1,
+      "passage": "Maya opened a small bakery called Hearth & Crumb in Pune. She spent ₹60,000 on a deck oven because consistent heat was essential for sourdough quality. In March, she raised the price of a sourdough loaf from ₹200 to ₹240 after flour prices increased. She decided not to join food delivery apps, preferring to serve neighborhood customers directly in the shop. In May, she hired Dev as an assistant baker to manage morning prep so she could focus on suppliers and customers.",
+      "questions": [
+        "What is the name of Maya's bakery, and which city is it in?",
+        "How much did the deck oven cost, and why was it important?",
+        "In which month did Maya raise the sourdough loaf price, and by how much?",
+        "Did Maya join food delivery apps? Explain why or why not."
+      ]
+    }
+  ]
+}

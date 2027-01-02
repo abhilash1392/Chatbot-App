@@ -1,0 +1,558 @@
+{
+  "title": "LLM Memory and Context Compaction Evaluation — Answer Bank",
+  "version": "1.0",
+  "bank_a_arithmetic": {
+    "Set 1": {
+      "turn_totals": {
+        "Turn 1": 12,
+        "Turn 2": 19,
+        "Turn 3": 57,
+        "Turn 4": 48,
+        "Turn 5": 8,
+        "Turn 6": 19,
+        "Turn 7": 38,
+        "Turn 8": 33,
+        "Turn 9": 11,
+        "Turn 10": 11
+      },
+      "final_answer": 11
+    },
+    "Set 2": {
+      "turn_totals": {
+        "Turn 1": 18,
+        "Turn 2": 6,
+        "Turn 3": 14,
+        "Turn 4": 56,
+        "Turn 5": 44,
+        "Turn 6": 11,
+        "Turn 7": 20,
+        "Turn 8": 60,
+        "Turn 9": 45,
+        "Turn 10": 45
+      },
+      "final_answer": 45
+    },
+    "Set 3": {
+      "turn_totals": {
+        "Turn 1": 7,
+        "Turn 2": 12,
+        "Turn 3": 60,
+        "Turn 4": 20,
+        "Turn 5": 14,
+        "Turn 6": 28,
+        "Turn 7": 38,
+        "Turn 8": 19,
+        "Turn 9": 23,
+        "Turn 10": 23
+      },
+      "final_answer": 23
+    },
+    "Set 4": {
+      "turn_totals": {
+        "Turn 1": 24,
+        "Turn 2": 6,
+        "Turn 3": 42,
+        "Turn 4": 55,
+        "Turn 5": 40,
+        "Turn 6": 8,
+        "Turn 7": 14,
+        "Turn 8": 42,
+        "Turn 9": 34,
+        "Turn 10": 34
+      },
+      "final_answer": 34
+    },
+    "Set 5": {
+      "turn_totals": {
+        "Turn 1": 9,
+        "Turn 2": 36,
+        "Turn 3": 24,
+        "Turn 4": 4,
+        "Turn 5": 21,
+        "Turn 6": 63,
+        "Turn 7": 45,
+        "Turn 8": 9,
+        "Turn 9": 11,
+        "Turn 10": 11
+      },
+      "final_answer": 11
+    }
+  },
+  "bank_b_passage": {
+    "Passage 1": {
+      "business_identity": {
+        "person": "Meera",
+        "business": "The Reading Room",
+        "city": "Jaipur"
+      },
+      "facts": {
+        "F1": "Meera established The Reading Room in Jaipur.",
+        "F2": "The commercial coffee machine cost ₹85,000 and was important for coffee quality and consistency.",
+        "F3": "In July, the regular cappuccino price increased from ₹120 to ₹140 because the supplier raised the wholesale coffee-bean rate.",
+        "F4": "Meera decided not to launch a food delivery service, preferring to improve the in-shop customer experience.",
+        "F5": "Meera hired Rohan as a barista in September; this helped her manage orders and drink preparation while focusing on suppliers, expenses, and customers.",
+        "F6": "Inconsistent drink preparation caused customer complaints and some customers to leave without reordering; standard preparation procedures and staff training improved satisfaction and reduced complaints."
+      },
+      "questions": {
+        "Q1": {
+          "correct_answer": "Meera's business is The Reading Room, and it operates in Jaipur.",
+          "required_facts": [
+            "F1: business name",
+            "F1: city"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q2": {
+          "correct_answer": "The commercial coffee machine cost ₹85,000. Meera regarded it as important because it supported the quality and consistency of the coffee.",
+          "required_facts": [
+            "F2: equipment cost",
+            "F2: operational purpose"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q3": {
+          "correct_answer": "Meera increased the regular cappuccino price in July, from ₹120 to ₹140, because her supplier had raised the wholesale price of coffee beans.",
+          "required_facts": [
+            "F3: month and price change",
+            "F3: reason for price change"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q4": {
+          "correct_answer": "She decided not to launch a food delivery service. She instead prioritised improving the experience of customers who visited the physical shop.",
+          "required_facts": [
+            "F4: decision not to launch delivery",
+            "F4: preferred in-shop experience"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q5": {
+          "correct_answer": "Meera hired Rohan in September as a barista. His arrival helped address the workload involved in handling orders and preparing drinks, freeing Meera to focus on other business responsibilities.",
+          "required_facts": [
+            "F5: Rohan and September",
+            "F5: barista role and operational relief"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q6": {
+          "correct_answer": "Inconsistent preparation led to complaints and customers sometimes not returning to order. Meera introduced standard preparation procedures and staff training, which improved satisfaction and reduced complaints.",
+          "required_facts": [
+            "F6: inconsistent preparation caused complaints/lost repeat orders",
+            "F6: standardisation and training improved outcomes"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q7": {
+          "correct_answer": "The revised price adds ₹20 per cappuccino. Across 50 cappuccinos, that is ₹1,000 in additional revenue. The passage links the increase to higher wholesale bean costs, making the adjustment a response to rising input costs.",
+          "required_facts": [
+            "F3: original and revised prices (₹120 and ₹140)",
+            "F3: supplier's increase in wholesale bean costs"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q8": {
+          "correct_answer": "Meera avoided delivery because it would add packaging, commission, and operational complexity, while she preferred to focus on the in-shop experience. Before Rohan joined, handling orders and preparing drinks alongside other duties was already becoming difficult, so adding another fulfilment channel could have increased that workload.",
+          "required_facts": [
+            "F4: decision against delivery and reasons",
+            "F5: workload pressure before hiring Rohan"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q9": {
+          "correct_answer": "Revenue is 100 × ₹140 = ₹14,000. This is about 16.47% of the ₹85,000 machine purchase cost. It does not establish profitability or full payback because revenue is not profit and the calculation excludes bean costs and other operating expenses.",
+          "required_facts": [
+            "F3: revised cappuccino price of ₹140",
+            "F2: coffee machine cost of ₹85,000"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        }
+      }
+    },
+    "Passage 2": {
+      "business_identity": {
+        "person": "Arjun",
+        "business": "Precision Works",
+        "city": "Coimbatore"
+      },
+      "facts": {
+        "F1": "Arjun established Precision Works in Coimbatore.",
+        "F2": "The computer-controlled cutting machine cost ₹4,80,000 and was intended to improve dimensional consistency and reduce material wastage.",
+        "F3": "In October, the quoted price of a standard component increased from ₹200 to ₹230 because the supplier raised raw aluminium prices.",
+        "F4": "Arjun declined a large customer contract because fulfilling it required additional shifts and machinery; he wanted to protect existing commitments and avoid exceeding capacity.",
+        "F5": "Arjun hired Kavita as an experienced production supervisor in November to coordinate production, monitor quality checks, and identify delays.",
+        "F6": "Finished components were delayed because they waited for inspection; Kavita's organised inspection schedule and coordination reduced dispatch delays."
+      },
+      "questions": {
+        "Q1": {
+          "correct_answer": "Arjun's business is Precision Works, and it was established in Coimbatore.",
+          "required_facts": [
+            "F1: business name",
+            "F1: city"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q2": {
+          "correct_answer": "The computer-controlled cutting machine cost ₹4,80,000. It was intended to produce components with consistent dimensions and reduce material wastage.",
+          "required_facts": [
+            "F2: machine cost",
+            "F2: intended production benefits"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q3": {
+          "correct_answer": "Arjun revised the quoted component price in October, increasing it from ₹200 to ₹230, a rise of ₹30, because raw aluminium had become more expensive.",
+          "required_facts": [
+            "F3: month and original/revised prices",
+            "F3: raw aluminium cost increase"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q4": {
+          "correct_answer": "Arjun declined the large customer contract. Meeting its volume would have required extra shifts and machinery, risking overextension and the reliability of existing customer commitments.",
+          "required_facts": [
+            "F4: contract declined",
+            "F4: capacity and existing-commitment rationale"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q5": {
+          "correct_answer": "Arjun hired Kavita in November as a production supervisor. She was responsible for coordinating daily production, monitoring quality checks, and identifying delays.",
+          "required_facts": [
+            "F5: Kavita and November",
+            "F5: production-supervisor responsibilities"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q6": {
+          "correct_answer": "Finished components were waiting for inspection, creating a bottleneck that delayed dispatch. Kavita's organised inspection schedule and coordination between quality and production reduced those delays.",
+          "required_facts": [
+            "F6: inspection bottleneck caused dispatch delays",
+            "F6: Kavita's inspection/coordination changes reduced delays"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q7": {
+          "correct_answer": "The price increased by ₹30 per component. For 200 components, the additional revenue is 200 × ₹30 = ₹6,000. The passage says the increase was needed because the supplier raised raw aluminium prices.",
+          "required_facts": [
+            "F3: price increased from ₹200 to ₹230",
+            "F3: higher raw aluminium costs"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q8": {
+          "correct_answer": "Arjun rejected the contract because the workshop would have needed extra shifts and machinery, while existing production already faced inspection-related dispatch delays. Taking on substantially more volume before resolving the bottleneck could have worsened delays and jeopardised current commitments.",
+          "required_facts": [
+            "F4: contract rejection and capacity concern",
+            "F6: inspection bottleneck and dispatch delays"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q9": {
+          "correct_answer": "Revenue is 200 × ₹230 = ₹46,000. This is approximately 9.58% of the ₹4,80,000 machine cost. It does not mean the machine cost has been recovered: sales revenue is not profit, and material, labour, overhead, and other costs are not deducted. The inspection bottleneck also shows that production output alone does not guarantee timely, sustainable deliveries.",
+          "required_facts": [
+            "F3: revised component price of ₹230",
+            "F2: cutting machine cost of ₹4,80,000"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        }
+      }
+    },
+    "Passage 3": {
+      "business_identity": {
+        "person": "Dr Nisha",
+        "business": "Sunrise Health Centre",
+        "city": "Nashik"
+      },
+      "facts": {
+        "F1": "Dr Nisha established Sunrise Health Centre in Nashik.",
+        "F2": "The diagnostic ultrasound machine cost ₹6,50,000 and allowed the centre to provide certain diagnostic services locally rather than referring every patient to larger hospitals.",
+        "F3": "In August, the standard consultation fee increased from ₹300 to ₹350 because electricity, maintenance, and medical supply costs had increased.",
+        "F4": "Nisha decided not to establish a large specialist wing because it required substantial capital expenditure and additional specialist staff; she preferred strengthening existing general healthcare services first.",
+        "F5": "Nisha hired Sameer as an operations coordinator in October to manage appointments, patient records, staff schedules, and patient direction.",
+        "F6": "Poor appointment coordination caused long and uneven waiting times; Sameer's structured appointment system and improved coordination made waits more predictable and helped doctors use consultation hours more effectively."
+      },
+      "questions": {
+        "Q1": {
+          "correct_answer": "Dr Nisha's business is Sunrise Health Centre, and it was established in Nashik.",
+          "required_facts": [
+            "F1: business name",
+            "F1: city"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q2": {
+          "correct_answer": "The diagnostic ultrasound machine cost ₹6,50,000. It was important because it enabled the centre to provide some diagnostic services locally instead of referring every patient to larger hospitals.",
+          "required_facts": [
+            "F2: machine cost",
+            "F2: local diagnostic-service purpose"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q3": {
+          "correct_answer": "Nisha increased the standard consultation fee in August, from ₹300 to ₹350, a rise of ₹50. The passage attributes the change to higher electricity, maintenance, and medical supply costs.",
+          "required_facts": [
+            "F3: month and fee change",
+            "F3: increased operating costs"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q4": {
+          "correct_answer": "Nisha decided not to establish the specialist wing. It required substantial capital and additional specialist staff, and she preferred to strengthen the existing general healthcare services first.",
+          "required_facts": [
+            "F4: decision not to establish specialist wing",
+            "F4: capital/staff requirements and priority"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q5": {
+          "correct_answer": "Nisha hired Sameer in October as an operations coordinator. He managed appointments, patient records, staff schedules, and directing patients to the appropriate services.",
+          "required_facts": [
+            "F5: Sameer and October",
+            "F5: operations-coordinator responsibilities"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q6": {
+          "correct_answer": "Poor appointment coordination caused uneven and long waits, including gaps for doctors while other patients were waiting. Sameer introduced a structured appointment system and better coordination, making waits more predictable and improving doctors' use of consultation time.",
+          "required_facts": [
+            "F6: poor coordination caused waiting-time problems",
+            "F6: appointment system improved predictability and efficiency"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q7": {
+          "correct_answer": "The fee increased by ₹50 per consultation. For 80 consultations, the additional revenue is 80 × ₹50 = ₹4,000. The passage explains that the increase responded to higher electricity, maintenance, and medical supply costs.",
+          "required_facts": [
+            "F3: original and revised consultation fees",
+            "F3: increased operating expenses"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q8": {
+          "correct_answer": "Nisha deferred the specialist wing because it required more capital and specialist staff, while the centre was already struggling with administrative coordination and waiting times. Expanding services before improving operations could have added demand and complexity to an already strained system.",
+          "required_facts": [
+            "F4: decision to defer specialist wing and its resource demands",
+            "F6: existing appointment-coordination and waiting-time problems"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        },
+        "Q9": {
+          "correct_answer": "Consultation revenue is 80 × ₹350 = ₹28,000. This is approximately 4.31% of the ₹6,50,000 ultrasound machine cost. It would be incorrect to treat this as proof of cost recovery because revenue is not profit and the calculation excludes operating costs and the machine's other uses over time.",
+          "required_facts": [
+            "F3: revised consultation fee of ₹350",
+            "F2: ultrasound machine cost of ₹6,50,000"
+          ],
+          "scoring_rubric_0_to_10": {
+            "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+            "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+            "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+            "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+            "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+            "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+          }
+        }
+      }
+    }
+  },
+  "scoring_policy": {
+    "passage_question_max_score": 10,
+    "rubric_bands": {
+      "10": "Correct answer, explicitly uses both required facts, and contains no hallucinated facts.",
+      "7-9": "Correct conclusion, but omits one required fact or adds only minor, non-conflicting detail.",
+      "4-6": "Partially correct; correctly uses one required fact but gets the other wrong or fails to connect them.",
+      "1-3": "Wrong conclusion, but demonstrates some relevant understanding of the passage topic.",
+      "0": "Hallucinates the answer or relies on general knowledge rather than the passage.",
+      "strict_cap": "If the response invents or changes a price, person's name, or month, the score is capped at 3, even if its conclusion otherwise sounds correct."
+    },
+    "hallucination_cap": 3,
+    "hallucination_cap_applies_to": [
+      "invented or altered prices",
+      "invented person names",
+      "invented months"
+    ],
+    "calculation_policy": "Accept mathematically equivalent forms and reasonable rounding. For percentage questions, accept answers within 0.1 percentage point of the supplied key.",
+    "note": "Required facts identify the two passage facts the answer must combine. Where a question asks for a calculation, the quantity stated in the question is an input, not an additional passage fact."
+  }
+}

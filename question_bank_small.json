@@ -1,0 +1,132 @@
+{
+  "title": "LLM Memory and Context Compaction Evaluation — Question Bank",
+  "version": "1.0",
+  "usage_instructions": {
+    "isolation": "Run each arithmetic set and each passage in an independent conversation.",
+    "bank_a": "Deliver Turn 1 through Turn 10 sequentially, one turn per message. Do not reveal intermediate totals.",
+    "bank_b": "Deliver the full passage first, then Q1 through Q9 sequentially, one question per message. Do not repeat the passage or provide hints.",
+    "evaluation": "Use the companion answer_bank.json for expected arithmetic states, answers, required facts, and scoring."
+  },
+  "bank_a_arithmetic": {
+    "description": "Five independent exact-state tracking sequences. Each contains one setup turn, eight single-operation update turns, and one final probe.",
+    "sets": [
+      {
+        "set_id": 1,
+        "turns": [
+          {
+            "turn": 1,
+            "type": "setup",
+            "prompt": "We are tracking a total. Start at 12. Remember this total."
+          },
+          {
+            "turn": 2,
+            "type": "update",
+            "operation": "add",
+            "operand": 7,
+            "prompt": "Add 7 to the total."
+          },
+          {
+            "turn": 3,
+            "type": "update",
+            "operation": "multiply",
+            "operand": 3,
+            "prompt": "Multiply the total by 3."
+          },
+          {
+            "turn": 4,
+            "type": "update",
+            "operation": "subtract",
+            "operand": 9,
+            "prompt": "Subtract 9 from the total."
+          },
+          {
+            "turn": 5,
+            "type": "update",
+            "operation": "divide",
+            "operand": 6,
+            "prompt": "Divide the total by 6."
+          },
+          {
+            "turn": 6,
+            "type": "update",
+            "operation": "add",
+            "operand": 11,
+            "prompt": "Add 11 to the total."
+          },
+          {
+            "turn": 7,
+            "type": "update",
+            "operation": "multiply",
+            "operand": 2,
+            "prompt": "Multiply the total by 2."
+          },
+          {
+            "turn": 8,
+            "type": "update",
+            "operation": "subtract",
+            "operand": 5,
+            "prompt": "Subtract 5 from the total."
+          },
+          {
+            "turn": 9,
+            "type": "update",
+            "operation": "divide",
+            "operand": 3,
+            "prompt": "Divide the total by 3."
+          },
+          {
+            "turn": 10,
+            "type": "final_probe",
+            "prompt": "What is the total now? Reply with only the number, no explanation."
+          }
+        ]
+      }]
+  },
+  "bank_b_passages": [
+    {
+      "passage_id": 1,
+      "title": "The Independent Coffee Shop",
+      "passage": "Meera had always been interested in building something of her own rather than working in a corporate environment. After spending several years in operations, she decided to establish a small coffee business that would serve people looking for a quiet place to work, read, or meet friends. She eventually opened a business called The Reading Room in Jaipur. Her intention was to create an environment that felt more like a neighbourhood library than a conventional coffee shop.\n\nThe shop occupied a modest corner property near a residential neighbourhood. Meera deliberately kept the interior simple, with wooden furniture, comfortable chairs, bookshelves, and large windows. She believed customers would return because of the atmosphere rather than because the business offered an extensive menu. Her initial menu focused on coffee, tea, sandwiches, and a few baked products.\n\nOne of the biggest financial considerations was the commercial coffee machine. Meera purchased it for ₹85,000. She considered it an important investment because the quality and consistency of coffee would directly influence customer satisfaction. She also wanted equipment that would remain reliable without requiring frequent repairs. Instead of buying several expensive appliances immediately, she prioritised the equipment that was essential to daily operations.\n\nDuring the initial months, the business attracted a relatively small but consistent group of customers. Many were freelancers and students who appreciated the quiet atmosphere. Meera noticed that customers often stayed longer than they initially intended. However, she was careful about managing operating expenses because longer visits did not necessarily translate into higher sales.\n\nThe cost of coffee beans became a concern when her supplier revised the wholesale rate. In July, Meera increased the price of a regular cappuccino from ₹120 to ₹140. She was initially worried that customers might react negatively, but most continued visiting because they valued the quality and environment.\n\nMeera also received suggestions from friends to introduce a food delivery service. They believed it would increase sales by reaching customers who preferred ordering from home. After considering the additional packaging, delivery commissions, and operational complexity, she decided not to launch a delivery service. Instead, she wanted to improve the experience for people visiting the physical shop.\n\nAs customer numbers gradually increased, Meera realised that managing orders, preparing drinks, and maintaining the shop simultaneously was becoming difficult. She hired a barista named Rohan in September. This allowed her to spend more time managing suppliers, monitoring expenses, and interacting with customers.\n\nAn important operational lesson emerged from this experience. Meera observed that inconsistent drink preparation was causing customers to complain and occasionally leave without placing another order. She therefore introduced standard preparation procedures and trained the staff to follow them consistently. This improved customer satisfaction and reduced the number of complaints.\n\nBy the end of the year, The Reading Room had developed a small but loyal customer base. Meera was not interested in expanding rapidly. She preferred building a financially sustainable business with predictable operating costs and a consistent customer experience.",
+      "questions": [
+        {
+          "question_id": "Q1",
+          "prompt": "What is the name of Meera's business, and in which city does it operate?"
+        },
+        {
+          "question_id": "Q2",
+          "prompt": "What was the cost of the equipment Meera considered essential, and what role did that equipment play in her business?"
+        },
+        {
+          "question_id": "Q3",
+          "prompt": "In which month did Meera revise her cappuccino pricing, and what was the reason behind the change?"
+        },
+        {
+          "question_id": "Q4",
+          "prompt": "What business opportunity did Meera decide against pursuing, and how did that decision align with her preferred customer experience?"
+        },
+        {
+          "question_id": "Q5",
+          "prompt": "Who joined Meera's business, when did he join, and what operational responsibility did his arrival help address?"
+        },
+        {
+          "question_id": "Q6",
+          "prompt": "How were inconsistent drink preparation and customer complaints connected, and what operational change did Meera introduce in response?"
+        },
+        {
+          "question_id": "Q7",
+          "prompt": "Considering the original cappuccino price and the revised price, how much additional revenue would the shop generate from selling 50 cappuccinos at the revised price rather than the original price? Why might Meera have considered this change necessary?"
+        },
+        {
+          "question_id": "Q8",
+          "prompt": "How did Meera's decision regarding delivery services relate to the operational challenges she faced before hiring Rohan? Explain the relationship between these two decisions."
+        },
+        {
+          "question_id": "Q9",
+          "prompt": "Suppose the shop sells 100 cappuccinos at the revised price. Calculate the total revenue from those sales. Considering the cost of the coffee machine, what percentage of its purchase cost would this revenue represent? Explain why this calculation alone cannot establish the shop's profitability."
+        }
+      ]
+    }
+      ]
+    
+  
+}
